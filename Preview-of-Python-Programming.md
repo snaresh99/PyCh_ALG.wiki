@@ -41,5 +41,17 @@ Creating and using objects:
 - Another way to indirectly create a new instance of a class is to call a function that creates and returns such an instance.
 - for example, python has a built in function named sorted that takes sequence of comparable elements as a parameter and returns a new instance of the list class containing those elements in a sorted order.
 
+- from a programmers perspective, yet another way to indirectly create a new instance of a class is to call a function that creates and returns such an instance.
+- for example, python has a built in function named sorted that takes a sequence of comparable elements as a parameter and returns a new instance of the list class containing those elements in sorted order.
+
+Calling Methods:
+++++++++++++++++
+- sorted(data). In this case data is a parameter sent to the function.
+- Python classes may also define one or more methods (also knwons as member functions) which are invoked on a specific instance of a class using the dot(. ) operator.
+- python list class has a method named sort that can be invoked with a syntax such as data.sort().
+- this particular method rearranges the contents of the list so that they are sorted.
+the expression to the left of the dot identifies the object upon which the method is invoked. Often, this will be an identifier (e.g., data), 
+
+
 
 
