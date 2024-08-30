@@ -24,6 +24,22 @@ Pg5:
 
 ![image](https://github.com/user-attachments/assets/9033063a-ae1e-4305-9946-928bb740063b)
 
+temperature = temperature + 5.0
+
 ![image](https://github.com/user-attachments/assets/f6528b69-f35c-4a1f-b7d9-c69df1d951a4)
+The execution of this command begins with the evaluation of the expression on the right-hand side of the = operator. That expression, temperature + 4.0, is evaluated basedon the existing binding of the name temperature, and so the result has value 102.6, that is 98.6 +4.0. That result is stored as a new floating point instance, and only then is the name on the left hand side of the assignment statement, temperature, re assigned to the result. 
+
+The temperature identifier has been assigned to a new value, while original continues to refer to the previously existing value.
+
+Creating and using objects:
++++++++++++++++++++++++++++
+- the process of creating a new instance of a class is known as instantiation.
+- In general, the syntax for instantiating an object is to invoke the constructor of a class. 
+- for instance if there were a class named model, we could create an instance of that class using a syntax such as m = model, assuming that the constructor does not require any parameters.
+- if the constructor does require parameter, we might use a syntax such as Model(p, q, r) to construct a new instance.
+- for example the command temperature  = 69.9 results in the creation of a new instance of the float class; the term 69.9 in that expression is a literal form. 
+- Another way to indirectly create a new instance of a class is to call a function that creates and returns such an instance.
+- for example, python has a built in function named sorted that takes sequence of comparable elements as a parameter and returns a new instance of the list class containing those elements in a sorted order.
+
 
 
