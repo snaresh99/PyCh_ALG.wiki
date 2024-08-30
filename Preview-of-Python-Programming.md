@@ -52,6 +52,21 @@ Calling Methods:
 - this particular method rearranges the contents of the list so that they are sorted.
 the expression to the left of the dot identifies the object upon which the method is invoked. Often, this will be an identifier (e.g., data), 
 
+- Python's list class has a method named sort that can be invoked with a syntax such as a data. sort().
+
+=> The expression data.sort() to the left of the dot identifies the object upon which the method is invoked. Often, this will be an identifier e.g., data, but we can use the dot operator to invoke a method upon the immediate result of some other operation.
+
+=> response.lower().startswith('y')
+first evaluates the method call, response.lower(), which itself returns a new string instance, and then the startswith('y') method is called on that intermediate string.
+
+=> Very important: When using a method of a class, it is important to understand its behavior. Some methods return information about the state of an object, gut do not change that state. These are known as accessors. Other methods, such as the sort method of the list class, do change the state of an object. These methods are known as mutators or update methods.
+
+Accessors: some methods return informaiton about the state of an object, but do not change that state.
+
+Mutators or update methods: other methods, such as the sort method of the list class, do  change the state of an object. These methods are known as mutators or update methods.
+
+
+
 
 
 
