@@ -68,3 +68,41 @@ Formally, a primitive operation corresponds to a low-level instruction with an e
 - Instead of trying to determine the specific execution time of each primitive operation, we will simply count how many primitive operations are executed, and use this number t as a measure of the running time of the algorithm.
 
 
+Example:
++++++++
+# first function ( Note the use of xrange)
+def sum1(n):
+'''
+Take an input of n and return the sum of the numbers from 0 to n
+'''
+final_sum = 0
+for x in range(n+1):
+    final_sum += x
+return final_sum
+
+sum(10) = 55
+
+# Second function
+def sum2(n):
+"""
+ Take an input n and return from 0 to n
+"""
+return (n*(n+1))/2)
+- First function iteratively adds the numbers, while the second function makes use of following:
+![image](https://github.com/user-attachments/assets/0b6190bb-45cf-4614-8afd-4535872c23a9)
+
+![image](https://github.com/user-attachments/assets/a8831907-4ada-45a9-9ad6-931c90d54e27)
+
+ We can see that the second function is much more efficient! Running at much faster rate than the first. However, we can not use "time" to run as an objective measurement, because that will depend on the speed of the computer itself and hardware capabilities. So we will need to use another method. Big-O.
+
+Very important to note:
+++++++++++++++++++++++++
+Formally, a primitive operation corresponds to a low-level instruction with an execution time that is constant. Ideally, this might be the type of basic operation that is executed by the hardware, although many of our primitive operations may be translated to a small number of instructions. Instead of trying to determine the specific execution time of each primitive operation, we will simply count how many primitive operations are executed, and use this number t as a measure of the running time algorithm.
+
+* This operation count will correlate to an actual running time in a specific computer, for each primitive operation corresponds to a constant number of instructions, and there are only a fixed number of primitive operations. The implicit assumption in this approach is that the running times of different primitive operations will be fairly similar. Thus the number, t, of primitive operations an algorithm performs will be proportional to the actual running time o that algorithm.
+
+
+
+
+
+
