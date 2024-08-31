@@ -19,4 +19,23 @@ Bool => the default constructor, bool() returns False.
 * Number evaluate to false if zero, and true if non-zero..
 * sequences and other containers types, such as strings and lists evaluate to False if empty and True if nonempty. An important application of this interpretations is the use of non boolean values as a condition in a control structure.
 
+The int class:
+++++++++++++++
+* The int and float classes are the primary numeric types in Python. 
+* The int class is designed to represent integer values with arbitrary magnitude.
+* unlike java and c++, which support different integral types with different precisions e.g., int, short, long Python automatically chooses  the internal representation for an integer based upon the magnitude of its value.
+* typical literals for integers include 0, 137 and -23. In some contexts, it is convenient to express an integral value using binary, octal or hexadecimal. That can be done by using aprefix of the number 0 and then a character to describe the base.
+-> 0b1011, 0o52 (octal representation) and 0x7f.
+
+=> The integer constructor, int(), returns value 0 by default. But this constructor can be used to construct an integer value based upon an existing value of another type.
+
+if f represents floating point value, the syntax int(f) produces the truncated value of f. 
+
+Examples: int(3.99) produce value 3, while int(-3.9) produces value -3.
+
+By default, the string must use base 10. If conversion from a different base is desired, that base casn be inticated as a second, optional, parameter. For example, the expression int('7f', 16) evalutes to the integer 127).
+int('7f', 16) evaluates to the integer 127.
+
+
+
 
