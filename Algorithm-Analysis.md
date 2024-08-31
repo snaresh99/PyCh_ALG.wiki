@@ -15,3 +15,56 @@ All other factors being equal, the running time of the same algorithm on the sam
 * If an algorithm has been implemented, we can study its running time by executing it on various test inputs and recording the time spent during each execution. A simple approach for doing this in python is by using the time function of the time module.
 * This function reports the number of seconds, or fractions otherof, that have elapsed since a benchmark time known as the epoch. 
 
+
+from time import time
+stime = time()
+run_alg
+etime = time()
+elapsed = etime -stime
+
+* The time function measures relative to what is known as the wall clock. Because many processes share use of a computer's central processing unit or cpu, the elapsed time will depend on what other process are running on the computer when the test is performed.
+* a fairer metric is the numbe rof cpu cycles that are used by the algorithm.
+
+We can then visualize the results by plotting
+the performance of each run of the algorithm as a point with x-coordinate equal to
+the input size, n, and y-coordinate equal to the running time, t. Figure 3.1 displays
+such hypothetical data.
+
+![image](https://github.com/user-attachments/assets/30cb58e2-d8ca-4b43-b874-232b6d51e216)
+
+![image](https://github.com/user-attachments/assets/04ba820c-311a-4cdc-a811-e4489d1ff7a9)
+
+Challenges of Experimental Analysis:
+++++++++++++++++++++++++++++++++++++
+* Experimental studies of running times are valuable, especially when fine tuning production-quality code, there are three major limitations to their use for algorithm analysis:
+1. Experimental running times of two algorithms are difficult to directly compare unless the experiments are performed on the same hardware and software environments.
+2. Experiments can be done only on a limited set of test inputs; hence, they leave out the running times of inputs not included in the experiment.
+3. An algorithm must be fully implemented in order to execute it to study its running time experimentally.
+
+This last requirement is the most serious drawback to the use of experimental studies.
+At early stages of design, when considering a choice of data structures or
+algorithms, it would be foolish to spend a significant amount of time implementing
+an approach that could easily be deemed inferior by a higher-level analysis.
+
+Moving Beyond Experimental Analysis:
+1. Our goal is to develop an approach to analyzing the efficiency of algorithms that:
+a. allow us to evaluate the relative efficiency of any two algorithms in a way that is independent of the hardware and software environment.
+b. Is performed by studying a high level description of the algorithm without need for implementation.
+c. Takes into account all possible inputs.
+
+Counting primitive operations:
++++++++++++++++++++++++++++++++
+* To perform the running time of an algorithm without performing experiments, we perform an analysis directly on a high level description of the algorithm (either in the form of an actual code fragment, or language independent pseudo-code). We define a set of primitive operations such as the following:
+a. assigning an identifier to an object.
+b. Determining the object associated with an identifier.
+c. performing an arithmetic operation 
+d. comparing two numbers.
+e. accessing a single element of a python list by index.
+f. calling a function (excluding operations executed within the function).
+g. returning from a function.
+
+Formally, a primitive operation corresponds to a low-level instruction with an execution time that is constant. Ideally, this might be the type of basic operation that is executed by the hardware, although many of our primitive operations may be translated to a small number of instructions.
+
+- Instead of trying to determine the specific execution time of each primitive operation, we will simply count how many primitive operations are executed, and use this number t as a measure of the running time of the algorithm.
+
+
