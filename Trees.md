@@ -52,6 +52,39 @@ Path:
 - A path is an ordered list of nodes that are connected by edges.
 - For example: Mammal -> Carnivora -> Felidae -> Felis  is a path there.
 
+Children:
+- The set of nodes "C" that have incoming edges from the same node to are said to be the children of that node.
+![image](https://github.com/user-attachments/assets/6ddd235b-f01d-4ae4-8eb9-a47a6df4b962)
+
+parent:
+* A node is the parent of all the nodes it connects to with outgoing edges.
+example child 1 is parent of node 1
+
+![image](https://github.com/user-attachments/assets/d83e514c-0389-47b6-8b1e-0dd11e193600)
+
+Siblings
+- Nodes in the tree that are children of the same parent are said to be siblings.
+![image](https://github.com/user-attachments/assets/9bdc9191-1224-4f96-acff-cdc541e79ab8)
+
+Sub Tree: 
+* A subtree is a set of nodes and edges comprised of a parent and all the descendants of  that parent.
+![image](https://github.com/user-attachments/assets/8cb95ecd-536c-4045-a850-018ea7a4da41)
+
+Leaf node:
+* A leaf node is a node that has no children.
+![image](https://github.com/user-attachments/assets/6776210e-0249-4bc5-847f-b980b469f558)
+
+Levels:
+* The level of a node "n" is the number of edges on the path from the root node to n.
+![image](https://github.com/user-attachments/assets/4d38a318-cfbe-42d2-aa75-5ebb5d76b597)
+
+Example: Node 1 and Node 2 takes exactly 1 path to get back to root node.
+Example 2: Node 3, 4, 5, and 6 takes exactly 2 path to get back to root node.
+
+
+
+
+
 
 
 
