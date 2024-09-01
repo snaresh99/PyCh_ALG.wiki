@@ -81,6 +81,25 @@ Levels:
 Example: Node 1 and Node 2 takes exactly 1 path to get back to root node.
 Example 2: Node 3, 4, 5, and 6 takes exactly 2 path to get back to root node.
 
+Height:
+- The height of a tree is equal to the maximum level of any node in the tree.
+![image](https://github.com/user-attachments/assets/3a0b4d81-a33e-4d24-b905-fac9a3a32598)
+
+Full Definition of a Tree:
+++++++++++++++++++++++++++
+A Tree consists of a set of nodes and a set of edges that connect pairs of nodes. A tree has the following properties.
+
+a. One node of the tree is designated as the root node.
+b. Every node n, except the root node, is connected by an edge from exactly one other node p, where p is the parent of n.
+c. A unique path traverses from the root to each node.
+d. If each node in the tree has a maximum of two children, we say that the tree is a binary tree.
+
+![image](https://github.com/user-attachments/assets/5bef9730-a00e-4ce2-9f94-068fd3796bf6)
+# Recursive Definition of a Tree:
+- A tree is either empty or consists of a root and zero or ore subtrees, each of which is also a tree.
+- The root of each subtree is connected to the root of the parent tree by an edge.
+
+
 
 
 
