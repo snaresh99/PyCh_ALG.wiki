@@ -107,6 +107,13 @@ Recursive explanation: Recursion section, recursion can be used to define trees 
 
 Each of three subtrees also have roots there could be at least 4 nodes.
 
+# Tree representation implementation
+List of lists
+- In a list of list tree, we will store the value of the root node as the first element of the list.
+- The second element of the list will itself be a list that represents the left subtree.
+- the third element of the list will be another list that represents the right subtree.
+
+![image](https://github.com/user-attachments/assets/c03f73ba-d3bd-4b7e-b6ce-1c41b5e35eea)
 
 
 
