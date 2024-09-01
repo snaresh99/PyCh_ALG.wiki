@@ -149,6 +149,18 @@ We note that most handled calculators have a button marked log, but this is typi
 
 ![image](https://github.com/user-attachments/assets/eb5b3da4-fd6d-4884-8b00-bd6a108aacd5)
 
+![image](https://github.com/user-attachments/assets/b8c885b0-87d3-4dd8-be9b-85f53e8fa16b)
+
+The Linear Function:
++++++++++++++++++++++
+
+Another simple yet important function is the linear function:
+
+           f(n) = n
+
+that is, given an input value n, the linear function f assigns the value n itself. This function arises in algorithm analysis any time we have to do a single basic operation for each of n elements. 
+
+For example, comparing a number x to each element of a sequence of size n will require n comparisons. The linear function also represents the best running time we can hope to achieve for any algorithm that process each of n objects that are not already in the computers memory, because reading in the n objects already requires n operations.
 
 
 
