@@ -101,6 +101,22 @@ Formally, a primitive operation corresponds to a low-level instruction with an e
 
 * This operation count will correlate to an actual running time in a specific computer, for each primitive operation corresponds to a constant number of instructions, and there are only a fixed number of primitive operations. The implicit assumption in this approach is that the running times of different primitive operations will be fairly similar. Thus the number, t, of primitive operations an algorithm performs will be proportional to the actual running time o that algorithm.
 
+Measuring Operations as a Function of input size:
++++++++++++++++++++++++++++++++++++++++++++++++++
+
+* To capture the order of growth of an algorithm's running time, we will associated, with each algorithm, a function f(n) that characterizes the number of primitive operations that are performed as a function of the input size n. 
+
+Focusing on the worst case input:
++++++++++++++++++++++++++++++++++++
+An algorithm may run faster on some inputs that it does on others of the same size. Thus, we may wish to express the running time of an algorithm as the function of the input size obtained by taking the average over all possible inputs of the same size. Unfortunately, such an average case analysis is typically quite challenging. It requires us to define a probability distribution on the set of inputs, which is often a difficult task.
+
+Very important: Average case analysis requires probability distribution on the set of inputs which is often a difficult task.
+* Worst case analysis is much easier than average case analysis, as it requires only the ability to identify the worst case input, which is often simple. Also, this approach typically leads to better algorithms. 
+* Making  the standard of success for an algorithm to perform well in the worst case necessarily requires that it will do well on every input.
+* That is, designing of worst case leads to stronger algorithmic muscles, much like a track star who always practices running up an incline.
+
+
+
 
 
 
