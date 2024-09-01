@@ -115,6 +115,44 @@ Very important: Average case analysis requires probability distribution on the s
 * Making  the standard of success for an algorithm to perform well in the worst case necessarily requires that it will do well on every input.
 * That is, designing of worst case leads to stronger algorithmic muscles, much like a track star who always practices running up an incline.
 
+* That is, designing of worst case algorithms leads to stronger algorithmic muscles, much like a track star who always practicies by running up an incline.
+
+The seven functions used in this book:
+++++++++++++++++++++++++++++++++++++
+
+The constant function:
+++++++++++++++++++++++
+* The simplest function that we can think of is the constant function. This is the function, 
+             f(n) = c
+
+This is a function, for some fixed constant c, such as c = 5, c =27, or c = 2^10.
+
+* That is, for any argument n, the constant function f(n) assigns the value c. In other words, it does not matter what the value of n is ; f(n) will always be equal to the constant value c.
+
+* This is because we are most interested in integer functions, the most fundamental constant function is g(n) =1, and this is the typical constant function we use in the book.
+* Note that any other constant function, f(n) = c, can be written as a constant c times g(n). That is f(n) = cg(n). in this case.
+
+** As simple as it is , the constant function is useful in algorithm analysis, because it characterizes the number of steps needed to do a basic operation on a computer, like adding two numbers, assigning a value to some variable, or comparing two numbers.
+
+The logarithm function:
+* ont of the interesting and sometimes even surprising aspects of the analysis of data structures and algorithms is the ubuquitous presence of the logarithm function, f(n)  = log to base b n for some constant b >1 This function is defined as follows:
+
+![image](https://github.com/user-attachments/assets/3fcabcb4-791d-430b-b4f6-cf5fa797b558)
+
+* The most common base for the logarithm function in computer science is 2, as computers store integers in binary, and because a common operation in many algorithms is to repeatedly divide an input in half. In fact, this base is so common that we will typically omit it form the notation when it is 2. That is, for us.
+
+![image](https://github.com/user-attachments/assets/537c3763-402f-4309-a11c-6d24c5599433)
+
+We note that most handled calculators have a button marked log, but this is typically for calculating the logarithm base 10 not base 2.
+
+* Computing the logarithm function exactly for any integer n involve the use of calculus, but we can use an approximation that is good enough for our purposes without calculus. In particular, we can easily compute the smallest integer greater than or equal to lob to base b n its called ceiling, log to base b n.
+
+![image](https://github.com/user-attachments/assets/eb5b3da4-fd6d-4884-8b00-bd6a108aacd5)
+
+
+
+
+
 
 
 
