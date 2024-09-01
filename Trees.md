@@ -99,6 +99,15 @@ d. If each node in the tree has a maximum of two children, we say that the tree 
 - A tree is either empty or consists of a root and zero or ore subtrees, each of which is also a tree.
 - The root of each subtree is connected to the root of the parent tree by an edge.
 
+![image](https://github.com/user-attachments/assets/8986c6a1-8f53-4413-8dde-a5f43d76a504)
+
+A tree is either empty or consists of a root and zero or sub trees.
+
+Recursive explanation: Recursion section, recursion can be used to define trees and define tree reversal algorithms.
+
+Each of three subtrees also have roots there could be at least 4 nodes.
+
+
 
 
 
