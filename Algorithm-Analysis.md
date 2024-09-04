@@ -120,7 +120,7 @@ Very important: Average case analysis requires probability distribution on the s
 The seven functions used in this book:
 ++++++++++++++++++++++++++++++++++++
 
-The constant function:
+#The constant function:
 ++++++++++++++++++++++
 * The simplest function that we can think of is the constant function. This is the function, 
              f(n) = c
@@ -134,7 +134,7 @@ This is a function, for some fixed constant c, such as c = 5, c =27, or c = 2^10
 
 ** As simple as it is , the constant function is useful in algorithm analysis, because it characterizes the number of steps needed to do a basic operation on a computer, like adding two numbers, assigning a value to some variable, or comparing two numbers.
 
-The logarithm function:
+#The logarithm function:
 * ont of the interesting and sometimes even surprising aspects of the analysis of data structures and algorithms is the ubuquitous presence of the logarithm function, f(n)  = log to base b n for some constant b >1 This function is defined as follows:
 
 ![image](https://github.com/user-attachments/assets/3fcabcb4-791d-430b-b4f6-cf5fa797b558)
@@ -151,7 +151,7 @@ We note that most handled calculators have a button marked log, but this is typi
 
 ![image](https://github.com/user-attachments/assets/b8c885b0-87d3-4dd8-be9b-85f53e8fa16b)
 
-The Linear Function:
+#The Linear Function:
 +++++++++++++++++++++
 
 Another simple yet important function is the linear function:
@@ -161,6 +161,26 @@ Another simple yet important function is the linear function:
 that is, given an input value n, the linear function f assigns the value n itself. This function arises in algorithm analysis any time we have to do a single basic operation for each of n elements. 
 
 For example, comparing a number x to each element of a sequence of size n will require n comparisons. The linear function also represents the best running time we can hope to achieve for any algorithm that process each of n objects that are not already in the computers memory, because reading in the n objects already requires n operations.
+
+
+# The N-Log-N Function
+++++++++++++++++++++++++++
+The next function we discuss in this section is the n-log-n function, 
+              f(n) = nlogn
+
+That is, the function that assigns to an input n the value of n times the logarithm base-two of n. This function grows a little more rapidly than the linear function and a lot less rapidly than the quadratic function; therefore, we would greatly prefer an algorithm with a running that that is proportional to nlogn, than one with quadratic running time. We will see several important algorithms that exhibit a running time proportional to the n-log-n function. For example the fastest possible algorithms for sorting n arbitrary values require time proportional to nlogn.
+
+# The quadratic function:
++++++++++++++++++++++++++++
+Another function that appears often in algorithm analysis is the quadratic function.
+        f(n) = n ^2
+That is given an input value n, the function f assigns the product of n with itself ( in other words, " nsquared")
+
+The main reason why the quadratic function appears in the analysis of algorithms is that there are many algorithms that have nested loops, where the inner loop performs a linear number of operations and the outer loop i s performed a linear number of times. Thus, in such cases, the algorithm performs n.n = n squared operations.
+
+# The cubic functions and other polynomials
+![image](https://github.com/user-attachments/assets/ddc8c32f-b8db-4d37-b9dd-f4909bd87021)
+
 
 
 
