@@ -98,6 +98,6 @@ in the loop we print out the current element after which we set current to point
 There are, however, several problems with this simplistic list implementation.
 * it requires too much manual work by the programmer.
 * it is too error prone ( this is a consequence of the first point).
-( too much of the inner workings of the list is exposed to the programmer.
+* too much of the inner workings of the list is exposed to the programmer.
 
 
