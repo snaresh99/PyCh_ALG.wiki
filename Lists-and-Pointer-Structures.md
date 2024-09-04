@@ -59,5 +59,13 @@ A simple type of node is one that only has a link to the next node.
 # Finding Endpoints:
 ![image](https://github.com/user-attachments/assets/3e38a79f-3784-45db-8d53-82bf0c9dd71d)
 
+#Node:
 
+![image](https://github.com/user-attachments/assets/3d9ef4c2-c1c5-4e47-85f9-5c6017a0c414)
+
+* you can add other things to the node class as you see fit. Just make sure that you keep in mind the distinction between node and data. if your node is going to create customer data then create a Customer class and put all the data there.
+* one thing you may want to do is implement the __str__ method so that it calls the __str__ method of the contained object is called when the node object is passed as print.
+
+def __str__(self):
+    return str(data)
 
