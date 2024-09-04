@@ -68,4 +68,36 @@ A simple type of node is one that only has a link to the next node.
 
 def __str__(self):
     return str(data)
+![image](https://github.com/user-attachments/assets/9c9f887a-4753-4339-9ad7-5a6eb35747af)
+
+![image](https://github.com/user-attachments/assets/76b7a5f5-763b-46c6-812f-dc4ee1343005)
+
+
+# Singly linked lists:
++++++++++++++++++++++++
+* A singly linked list is a list with only one pointer between two successive nodes.
+* It can only be traversed in a single direction, that is you can go from the first node in the list to the last node, but you cannot move from the last node to the first node.
+*
+
+>>> n1 = Node('eggs')
+>>> n2 = Node('ham')
+>>> n3 = Node('spam')
+Next we link the nodes together so that they form a chain:
+>>> n1.next = n2
+>>> n2.next = n3
+
+To traverse the list, you could do something like the following. We start by setting variable current to the first item in the list:
+
+current = n1
+while current:
+   print(current.data)
+   current = current.next
+
+in the loop we print out the current element after which we set current to point to the next element in the list. We keep doing this until we have reached the end of the list.
+
+There are, however, several problems with this simplistic list implementation.
+* it requires too much manual work by the programmer.
+* it is too error prone ( this is a consequence of the first point).
+( too much of the inner workings of the list is exposed to the programmer.
+
 
