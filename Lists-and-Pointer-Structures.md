@@ -31,3 +31,33 @@ An array is a sequential list of data. Being sequential means that each element 
 ofcourse, the flip side of the coin is that arrays are very fast. Since each element follows from the previous one in memory, there is no need to jump around between different memory locations. This can be a very important point to take into considerations when choosing between a list and an array in your own real world applications.
 ![image](https://github.com/user-attachments/assets/02cda6a9-e69b-4766-bb5e-599d1a35bef8)
 
+
+# Pointer Structures
+* Contrary to arrays, pointer structures are lists of items that can be spread out in memory.
+* This is because each item contains one or more links to other items in the structure. 
+* What type of links these are dependent on the type of structure we have. 
+* if we are dealing with linked lists, then we will have links to the next and possibly previous items in the structure. 
+* In the case of a tree, we have a parent child links as well as sibling links. In a tile based game where the game map is built up of hexes, each node will have links to up to six adjacent map cells.
+
+* There are several benefits with pointer structures, First of all, they don't require sequential storage space. Second, they can start small and grow arbitrarily as you add more nodes to the structure.
+
+This comes at a cost. if you have a list of integers, each node is going to take up the same of an integer, as well as an additional integer for storing the pointer to the next node.
+
+# Nodes:
+* At the heart of lists ( and several other data structures) is the concept of a node. Before we go any further, let us consider this idea for a while:
+>>> a = "Egg"
+>>> b = "Beetroot"
+>>> c = "carrot"
+
+Now you have three variables, each with a unique name, a type, and a value. Wheat we do not have is a way of saying in which way the variables relate to each other. Nodes allows us to do this. A node is a container of data, together with one or more links to other nodes. A link is a pointer.
+
+A simple type of node is one that only has a link to the next node.
+
+![image](https://github.com/user-attachments/assets/fa348f2a-e98c-42f4-bce9-36362ef4f5e5)
+
+
+# Finding Endpoints:
+![image](https://github.com/user-attachments/assets/3e38a79f-3784-45db-8d53-82bf0c9dd71d)
+
+
+
