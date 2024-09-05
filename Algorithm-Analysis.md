@@ -241,6 +241,9 @@ Code fragment 3.1: a function that returns the maximum value of a python list.
 
 * This is a classic example of an algorithm with a running time that grows proportional to n, as the loop executes once for each data element, with some fixed number of primitive operations executing for each pass. In the remainder of this section, we provide a framework to formalize this claim.
 
+quick recap of integer numbers: Its a whole number that can be positive, negative or zero (not fractional).
+
+Real numbers: Real numbers include any numbers positive and negative integers, fractional and irrational numbers, in other words any number that we can think of except complex numbers.
 
 
 
