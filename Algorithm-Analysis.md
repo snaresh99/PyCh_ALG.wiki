@@ -207,6 +207,44 @@ Note: Running times that are polynomials with small degree are generally better 
 # Summations:
 * A notation that appears again and again in the analysis of data structures and algorithms is the summation, which is defined as follows:
 ![image](https://github.com/user-attachments/assets/4ace884a-de74-4d44-a0b6-c780dd432725)
+# Comparing growth rates
+* To sum up, tatble 3.1 shows, in order, each of the seven common functions used in algorithm analysis.
+![image](https://github.com/user-attachments/assets/b32e25ec-481c-4ff9-bfeb-2113d677dd57)
+
+# The ceiling and Floor functions
+
+One additional comment concerning the functions above is in order. When discussing logarithms, we noted that the value is generally not an integer, yet the running time of an algorithm is usually expressed by means of an integer quantity, such as the number of operations performed. Thus, the analysis of an algorithm may sometimes involve the use of the floor function ceiling function, which are defined respectively as follows.
+
+* [x] = the largest integer less than or equal to x.
+* [x] = the smallest integer greater than or equal to x.
+
+# Asymptotic Analysis
+* In algorithm analysis, we focus on the growth rate of the running time as a function of the input size n, taking a "big-picture" approach. For example, it is often enough just to know that the running time of an algorithm grows proportionally to n.
+
+** It is often enough just to know that the running time of an algorithm grows proportionally to n.
+
+* We analyze algorithms using mathematical notation for functions that disregards constant factors.
+* Namely, we characterize the running times of algorithms by using functions that map the size of the input, n, to values that corresponds to the main factor that determines the growth rate in terms of n. 
+* The approach reflects that each basic step in pseudo-code description or a high level lauguage implementation may correspond to a small number of primitive operations.
+* Thus, e can perform an analysis of an algorithm by estimating the number of primitive operations executed up to a constant factor, rather than getting bogged down in language specific or hardware specific analysis of the exact number of operations that execute on the computer.
+* As a tangible example, we revist the goal of finding the largest element of a python list; we first used this example when introducing for loops on pg 21.
+
+def find_max(data):
+""" Return the maximum element from a nonempty python list"""
+    biggest = data[0]
+    for val in data:
+        if val > biggest:
+            biggest = val
+    return biggest
+
+Code fragment 3.1: a function that returns the maximum value of a python list.
+
+* This is a classic example of an algorithm with a running time that grows proportional to n, as the loop executes once for each data element, with some fixed number of primitive operations executing for each pass. In the remainder of this section, we provide a framework to formalize this claim.
+
+
+
+
+
 
 
 
