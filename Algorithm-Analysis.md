@@ -245,6 +245,41 @@ quick recap of integer numbers: Its a whole number that can be positive, negativ
 
 Real numbers: Real numbers include any numbers positive and negative integers, fractional and irrational numbers, in other words any number that we can think of except complex numbers.
 
+Remember from asymptotic analysis: In algorithms, we focus on the growth rate of the running time as a function of the input size n, taking a big-picture approach.
+* We focus on the growth rate of the running time as a function of the input size n.
+* We focus on the growth rate of the running time as a function of the input size n, taking a big picture approach. For example, it is often enough just to know that the running time of an algorithm grows proportionally to n.
+
+# Big Oh or Big O Notation:
+def sum1(n):
+   """ Take an input of n and return the sum of the numbers from 0 to n
+   """
+   final_sum = 0
+   for x in range(n + 1):
+       final_sum += x
+   return final_sum
+
+
+def sum2(n):
+   """
+   Take an input of n and return the sum of the numbers from 0 to n
+   """
+   return (n*(n+1))/2
+
+* Now we want to develop a notation to objectively compare the efficiency of these two algorithms.
+* A good place to start would be to compare the number of assignments each algorithm makes.
+* The original sum1 function will create an assignment n+1 times, we can see this from the range based function. This means it will assign the final_sum variable n+1 times. We can then say that for a problem of n size ( in this case just a number n) this function will take 1+n steps.
+* This n notation allows us to compare solutions and algorithms relative to the size of the problem, since sum1(10) and sum1(10000) would take very different times to run but be using the same algorithm. We can also note that as n grows very large, the +1 wont have much effect. So let's begin discussing how to build a syntax for this notation.
+
+Big-O notation describes how quickly runtime will grow relative to the input as input get arbitrarily large.
+
+Let's examine some of these points more closely:
+* Remember, we want to compare how quickly runtime will grows, not compare exact runtimes, since those can vary depending on hardware.
+* Since we want to compare for a variety of input sizes, we are only concerned with runtime grow relative to the input. This is why we use n for the notation.
+* As n gets arbitrarily large we only worry about terms that will grow the fastest as n gets large, to this point, Big-O analysis is also known as asymptotic analysis.
+
+
+
+
 
 
 
