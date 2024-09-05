@@ -181,7 +181,6 @@ The main reason why the quadratic function appears in the analysis of algorithms
 # The cubic functions and other polynomials
 ![image](https://github.com/user-attachments/assets/ddc8c32f-b8db-4d37-b9dd-f4909bd87021)
 
-
 Another function used in the analysis of algorithms is the exponential function:
            f(n) = b to the power of n.
 Where b is a positive constant, called the base, and the argument n is the exponent. That is, function f(n) assigns to the input argument n the value obtained by multiplying the base b by itself n times. As was the case with the logarithm function, the most common base for the exponential function in algorithm analysis is b =2.
@@ -189,6 +188,25 @@ Where b is a positive constant, called the base, and the argument n is the expon
 for example, an integer word containing n bits can represent all the non-negative integer less than 2 to the power of n. if we have a loop that starts by performing one operation and then doubles the number of operations performed with each iteration, then the number of operations performed in the nth iteration is 2 to the power of n.
 
 * We sometimes have other exponent besides n, however; hence, it is useful for us to know a few handy rules for working with exponents. In particular, the following exponent rules are quite helpful.
+
+
+f(n) = 2 + 5n + n to the power of 2
+f(n) = 1 + n to the power of 3
+f(n) = 1
+f(n) = n
+f(n) = n to the power of 2.
+
+We could argue that this book presents just four important functions used in algorithm analysis, but we will stick to saying that there are seven.
+
+1. constant
+2. Linear
+3. Quadratic functions are too important to be lumped in with other polynomials.
+
+Note: Running times that are polynomials with small degree are generally better than polynomial running times with larger degree.
+
+# Summations:
+* A notation that appears again and again in the analysis of data structures and algorithms is the summation, which is defined as follows:
+![image](https://github.com/user-attachments/assets/4ace884a-de74-4d44-a0b6-c780dd432725)
 
 
 
