@@ -181,6 +181,15 @@ The main reason why the quadratic function appears in the analysis of algorithms
 # The cubic functions and other polynomials
 ![image](https://github.com/user-attachments/assets/ddc8c32f-b8db-4d37-b9dd-f4909bd87021)
 
+Another function used in the analysis of algorithms is the exponential function:
+           f(n) = b to the power of n.
+Where b is a positive constant, called the base, and the argument n is the exponent. That is, function f(n) assigns to the input argument n the value obtained by multiplying the base b by itself n times. As was the case with the logarithm function, the most common base for the exponential function in algorithm analysis is b =2.
+
+for example, an integer word containing n bits can represent all the non-negative integer less than 2 to the power of n. if we have a loop that starts by performing one operation and then doubles the number of operations performed with each iteration, then the number of operations performed in the nth iteration is 2 to the power of n.
+
+* We sometimes have other exponent besides n, however; hence, it is useful for us to know a few handy rules for working with exponents. In particular, the following exponent rules are quite helpful.
+
+
 
 
 
