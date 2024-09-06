@@ -305,6 +305,7 @@ Justification: By the big-Oh definition, we need to find a real constant c>0 and
 * The algorithm find_max, for computing the maximum element of a list of n numbers, runs in O(n) time.
 
 * Justification: The initialization before the loop begins requires only a constant number of primitive operations. Each iteration of the loop also requires only a constant number of primitive operations, and the loop executes n times.
+* Therefore 
 
 
 
