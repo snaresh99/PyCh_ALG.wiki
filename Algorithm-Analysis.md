@@ -277,6 +277,40 @@ Let's examine some of these points more closely:
 * Since we want to compare for a variety of input sizes, we are only concerned with runtime grow relative to the input. This is why we use n for the notation.
 * As n gets arbitrarily large we only worry about terms that will grow the fastest as n gets large, to this point, Big-O analysis is also known as asymptotic analysis.
 
+# The Big Oh notation from from DSA text book:
+* Let f(n) and g(n) be functions mapping positive integers to positive real numbers. 
+* We say that f(n) is O(g(n)), for n>=n0 if there is a real constant c>0 and an integer constant n0 >=1 such that
+               f(n) <=cg(n), for n>=n0
+
+* This definition is often referred to as the "big-oh" notation, for it is sometimes pronounced as "f(n_ is big-oh of g(n)."
+![image](https://github.com/user-attachments/assets/2f6492f0-8287-4dcf-8915-e7fd4c72cc70)
+
+Illustrating the big-Oh notation. The function f(n) is O(g(n)), since f(n)<=c.g(n) when n>=n0
+
+Example 3.6: The function 8n + 5 is O(n)
+
+Justification: By the big-Oh definition, we need to find a real constant c>0 and an integer constant n0>=1 such that 8n + 5 <= cn for every integer n>=n0.
+
+* By the big-oh definition, we need to find a real constant c > 0 and an integer constant n0 >= 1 such that 8n + 5 <= cn for every integer n>= n0. 
+
+* it is easy to see that a possible choice is c = 9 and n0 = 5. Indeed, this is one of infinitely many choices available because there is a trade-off between c and n0. For example, we could rely on constants c = 13 and n0 = 1.
+* The big-oh notation allows us to say that a function f(n) is less than or equal to another function g(n) up to a constant factor and in the asymptotic sense as n grows toward infinity. This ability comes from the fact that the definition uses <= to compare f(n) to a g(n) times a constant, c, for the asymptotic cases when n>=n0. 
+* However, it is considered poor taste to say"f(n) <=O(g(n))", since the big-oh already denotes the "less than or equal to" concept. Likewise, although common, it is not fully correct to say "f(n) = O(g(n))", with the usual understanding of the = relation. because there is no way to make sense of the symmetric statement, O(g(n)) = f(n)". It is best to say.
+   f(n) is O(g(n))
+
+* Alternatively, we can say "f(n) is order of g(n)". For the more mathematically inclined, it is also correct to say, "f(n) E O(g(n)). Even with this interpretation, there is considerable freedom in how we can use arithmetic operations with the big oh notation, and with this freedom comes a certain amount of responsibility.
+
+* The big-Oh notation is used widely to characterize running times and space bounds in terms of some parameter n, which varies from problem to problem, but is always defined as a chosen measure of the "size" of the problem. For example, if we are interested in finding the largest element in a sequence, as with the find_max algorithm, we should let n denote the number of elements in that collection. 
+* Using the big-Oh notation, we can write the following mathematically precise statement on the running time of algorithm find_max for any computer.
+* The algorithm find_max, for computing the maximum element of a list of n numbers, runs in O(n) time.
+
+* Justification: The initialization before the loop begins requires only a constant number of primitive operations. Each iteration of the loop also requires only a constant number of primitive operations, and the loop executes n times.
+
+
+
+
+
+
 
 
 
