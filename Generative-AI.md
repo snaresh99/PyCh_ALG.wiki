@@ -41,4 +41,46 @@ c. Predictive Maintenance.
 
 # LLAMA- 2:
 - Generative AI in one sentence: Generative AIis a subset of artificial intelligence that uses advanced techniques to create human like content and data.
+- Can be used to generate high quality natural language text, making it valuable for various tasks such as content creation, language understanding and conversational AI application.
+- Family of generative text models that are optimized for assistant like chat use cases or can be adapted for a variety of natural language generation tasks.
+
+# NVIDIA GPT:
+Family of production ready LLMs that can be tuned to build generative AI solutions.
+- Creating product descriptions, customer queries and writing code.
+
+# GPT 4 :
+Creates a human like text and content (images, music, and more), and answers questions in a conversational manner.
+
+# How Generative AI works?
+![image](https://github.com/user-attachments/assets/fbc80673-70c7-42b0-94d0-bdeb2dd5e4ee)
+- The large language models (LLMs) powering the advances in generative AI are a significant turning point. 
+- They've not only cracked the code on language complexity, enabling machines to learn, context, infer intent, and be independently creative. They can also be fine tuned for wide range of different tasks.
+- A foundation model is trained on a large amount of unlabeled data that is data that does not have any predefined categories, labels, or annotations, such as raw text, images, audio, or video.
+- Unlabled data is abundant and diverse and can be obtained from various sources such as  the internet, social media platforms, or proprietary data sets.
+- A foundation model trained on text data can be used to solve problems related to natural language processing such as question answering, information extraction, etcetra.
+- The possibility on what a foundation model can generate are endless and depend on the creativity and ingenuity of the users who apply them to different problems and domains.
+- Large language models utilize a specialized neural network known as the transformer to grasp patterns and relationships within textual data.
+- They undergo pre-training on extensive text data sets that can be fine tuned for specific tasks.
+- The goakl of the language model is to predict the next word in a sequence, given a preceeding word in a context to predict the next word.
+- While this examples pretains to the english language, the prediction could apply to computer programming language or other language.
+- The model generate text one word at a time based on the input prompt provided by the user.
+- Input prompt -> One word at a time based on the input word provided by the user.
+
+In this case the input word provided by the user: 
+- Write a review about a italian restaurant that i visited and enjoyed:
+* The input prompt is broken down into smaller tokesns
+=
+
+
+
+
+
+- 
+
+
+
+
+
+
+
 
