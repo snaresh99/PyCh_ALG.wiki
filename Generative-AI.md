@@ -68,8 +68,19 @@ Creates a human like text and content (images, music, and more), and answers que
 
 In this case the input word provided by the user: 
 - Write a review about a italian restaurant that i visited and enjoyed:
-* The input prompt is broken down into smaller tokesns
-=
+* The input prompt is broken down into smaller tokens that are then fed back into the model. The model then predicts the next word in the sequence based on the tokens it has received.
+- This process continues until the user stops providing inputs or the model reaches a predetermined stopping point. 
+- LLMs are constructed based on tokes which represents the smallest units of meaning in a language. Token encompass words, characters, sub words, or other symbols representing linguistic elements.
+- Transformer architecture: Transformer architecture is used to establish relationships between words.
+- Transformer model architecture empowers the model LLM to comprehend and recognize relationships and connections between tokens and concepts using a self attention mechanism. 
+- Self attention mechanism.
+- This mechanism assigns a score commonly referred to as a weight to a given item or token to determine the relationship.
+![image](https://github.com/user-attachments/assets/7028b371-faf0-4f6c-8309-7548606e875f)
+
+# GPUs Power Generative AI and LLMs:
+- Generative AI driving the usage of GPUs
+
+- 
 
 
 
