@@ -36,4 +36,25 @@ there is no circularity in the definition, because each time the function is inv
 
 * A recursion trace closely mirrors the programming language's execution of the recursion. In python, each time a function (recursive or otherwise) is called, a structure known as an activation record or frame is created to store information about the progress of that invocation of the function. This activation record includes a namespace for storing function calls parameters and local variables and information about which command in the body of the function is currently executing.
 
+* A recursion trace closely mirrors the programming language's execution of the recursion.
+- In Python, each time a function(recursive or otherwise) is called, a structure known as an activation record or frame is called is created to store information about the progress of that invocation of the function.
+- this activation record includes a namespace for storing the function call's parameters and local variables and information about which command in the body of the function is currently executing.
+- When the execution of a function leads to a nested function call, the execution of the former call is suspended and its activation record stores the place in the source code at which the flow of the control should continue upon return of the nested call.
+- This process is used both in the standard case of one function calling a different function, or in the recursive case in which function invokes itself.
+- The key point is that there is a different activation record for each active call.
+
+
+# Drawing an English Ruler
+* In the case of computing a factorial, there is no compelling reason for preferring recursion over a direct iteration with a loop. As a more complex example of the use of recursion, consider how to draw the markings of atypical English ruler.
+- As a more complex example of the use of recursion, consider how to draw the markings of a typical English ruler.
+ * For each inch, we place a tick with a numeric label. 
+ * We denote the length of the tick designating a whole inch as the major tick length.
+
+In general, an interval with a central tick length L>=1 is composed of:
+* an interval with a central tick length L -1
+* A single tick of length L.
+* An interval with a central tick length L-1
+
+
+
 
