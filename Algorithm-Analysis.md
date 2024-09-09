@@ -305,7 +305,42 @@ Justification: By the big-Oh definition, we need to find a real constant c>0 and
 * The algorithm find_max, for computing the maximum element of a list of n numbers, runs in O(n) time.
 
 * Justification: The initialization before the loop begins requires only a constant number of primitive operations. Each iteration of the loop also requires only a constant number of primitive operations, and the loop executes n times.
-* Therefore 
+
+
+# UDEMY: DSA - Big O explanation:
+
+# First function (Note the use of xrange since this is in Python 2)
+def sum1(n):
+    '''
+    Take an input of n and return the sum of the numbers from 0 to n
+    '''
+    final_sum = 0
+    for x in range(n+1): 
+        final_sum += x
+    
+    return final_sum
+
+
+def sum2(n):
+    """
+    Take an input of n and return the sum of the numbers from 0 to n
+    """
+    return (n*(n+1))/2
+
+* Now we want to develop a notation to objectively compare the efficiency of these two algorithms, A good place to start would be to compare the number of assignments each algorithm makes.
+- A good place to start with would be to compare the number of assignments each algorithm makes.
+* The original sum1 function will create an assignment n+1 times, we can see this from the range based function.
+* This means it will assign the final_sum variable n+1 times. We can then say that for a problem of n size (in this case just a number n) this function will take 1+n steps.
+* This n notation allows us to compare solutions and algorithms relative to the size of the problem, since sum1(10) and sum1(100000) would take very different times to run but be using the same algorithm. 
+* We can also note that as n grows very large, the +1 won't have much effect. 
+
+Big-O notation describes how quickly runtime will grow relative to the input as the input gets arbitrarily large.
+
+* As the input gets arbitrarily large.
+- How quickly runtime will grow relative to the input as the input gets arbitrarily large.
+
+![image](https://github.com/user-attachments/assets/43698cf9-cce1-4d24-b597-846262840b80)
+
 
 
 
