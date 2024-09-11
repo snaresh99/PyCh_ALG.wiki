@@ -378,6 +378,7 @@ plt.legend(loc=0)
 plt.ylabel('Relative Runtime')
 plt.xlabel('n')
 
+![image](https://github.com/user-attachments/assets/fe77fe30-f7bf-4e60-9fb8-a53032c31d57)
 
 
 
