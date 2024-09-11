@@ -7,4 +7,32 @@ a. Pandas
 b. Scikit learn,
 c. SciPy.
 
--> 
+-> Numpy's are very often preferred over Python lists, and you'll see that selecting elements from arrays is very similar to selecting elements from lists.
+* NumPy: Library is the core library for scientific computing in Python. It provides a high performance multidimensional array object, and tools for working these arrays.
+
+>>> import numpy as np.
+![image](https://github.com/user-attachments/assets/751ee7b1-e9db-4b55-9678-85f26d12691f)
+
+>>> c = np.array([[(1.5,3,2), (4,5,6)],[(7,8,9),(11,12,13)]], dtype=float)
+>>> print(c)
+[[[ 1.5  3.   2. ]
+  [ 4.   5.   6. ]]
+
+ [[ 7.   8.   9. ]
+  [11.  12.  13. ]]]
+
+
+Two dimensional array:
+>>> b = np.array([(1.5,3,2), (4,5,6)], dtype = float)
+>>> print(b)
+[[1.5 3.  2. ]
+ [4.  5.  6. ]]
+
+Single dimensional array:
+>>> b = np.array([(1.5,3,2), (4,5,6)], dtype = float)
+>>> print(b)
+[[1.5 3.  2. ]
+ [4.  5.  6. ]]
+
+
+
