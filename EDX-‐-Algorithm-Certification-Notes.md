@@ -42,7 +42,7 @@ a. upshot: 4n +2.
 running time of merge on array of m number is <= 4m + 2
 * loop iterations.
 
-** Key questions:
+Key questions:
 how many lines of code does merge sort require? analyzing merge sort seems a lot more intimidating, because if it keeps spawning off these recursive versions of itself. so the number of recursive calls, the number of things we have to analyze, is blowing up exponentially as we think.
 - 
 
