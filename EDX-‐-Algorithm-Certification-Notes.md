@@ -46,5 +46,11 @@ running time of merge on array of m number is <= 4m + 2
 how many lines of code does merge sort require? analyzing merge sort seems a lot more intimidating, because if it keeps spawning off these recursive versions of itself. so the number of recursive calls, the number of things we have to analyze, is blowing up exponentially as we think.
 - 
 
+Logarithm 1024 = 10
+
+logarithm is much much smaller.
+f(n) = log n(to base 2) is much smaller.
+
+
 
     
