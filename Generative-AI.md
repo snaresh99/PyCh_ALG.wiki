@@ -136,6 +136,94 @@ Generative AI's are as biased as humans are as they are being trained by humans.
 
 ![image](https://github.com/user-attachments/assets/e1a30dc2-5f42-4f5e-8df5-07b1f432e797)
 
+* Generative AI produces new content based on patterns and trends learned from training data.
+* Traditional AI, on the other hand focuses on detecting patterns, making decisions, honing analytics, classifying data, and detecting fraud.
+* Generative AI and Traditional AI are not mutually exclusive, but complimentary.
+* Generative AI presents exciting opportunities for enterprises to overcome challenges and unlock new possibilities.
+* Traditional AI are still able to address many use cases and tend to be less compute intensive.
+![image](https://github.com/user-attachments/assets/580bbfc4-f78d-46b9-a7c2-327c39cf07f5)
+
+# Building Foundational models from scratch
+* Building foundational models form scratch requires a lot of data and compute resources making it very costly process.
+
+![image](https://github.com/user-attachments/assets/44c8ea6f-650e-4ee2-b514-f9189a6aabc0)
+
+* Customize pre-trained model requires less data, resources, and expertise.
+- it involves feeding the model with domain specific data tasks adjusting the data parameters accordingly.
+- its less resource intensive, but also requires some knowledge of the model capabilities.
+- Customizing a pre=trained model, on the other hand, requires less data, resources and expertise.
+- It involves feeding the model with domain specific data tasks and adjusting the model parameters accordingly.
+- Its less resource intensive but also requires knowledge about the model capabilities data format and evaluation metrics.
+- As a result many organization use the most cost effective approach of leveraging existing foundational models like those offered by AI research companies and fine tuned to their specific needs.
+
+* Building custom LLMs requires massive amounts of training data.
+To get these models understand, predict, and generate human like text, we need to feed them with substantial corpus of diverse and high quality data.
+![image](https://github.com/user-attachments/assets/34567fbc-5659-4612-bf30-2edb7a8b94c2)
+* This presents a challenge of not only data collection, but also its curation, storage and management.
+* The sheer scale of computation required for these models is immense. It demands a robust large scale computing infrastructure which is expensive.
+* Implementing LLM's requires more than right hardware it also necessitates to have right software.
+* Organization needs tools that address both training and inference challenges from algorithm development to accelerating inference on a distributed infrastructure.
+* LLMs are complex and sophisticated. They require deep understanding of AI, machine learning, and data science principles, building and fine tuning these models requires a high degree of technical expertise in these areas which can be difficult to find and retain.
+![image
+
+](https://github.com/user-attachments/assets/908619d3-fe61-4bb0-8cf0-a9ee2cb2a6a9)
+
+# Getting started with Generative AI:
+1. Identify Business Opportunity: Target use cases that have meaningful business impact and can be customized with unique data.
+2. Build out domain and AI teams: Identify internal resources and augment them with AI expertise from partners and application providers.
+* Form an interdisciplinary team who understands both business and AI landscape.
+
+
+3. Analyze Data for Training and Customization: Acquire, refine, and safeguard data to build either data intensive foundation models or customize existing models.
+4. Invest in Accelerated Infrastructure. Access infrastructure, architecture, and operating model, while considering costs and energy consumption.
+
+5. Develop Plan for responsible AI. Leverage tools and best practices to ensure responsible AI principles are adopted across the company.
+In essence, deploying generative AI in an organization is not just about the technology,  but also aligning with business goals, team capabilities, data strategies, infrastructure readiness and a commitment for responsible AI.
+![image](https://github.com/user-attachments/assets/3e30d0bc-0a52-4d35-b43b-96d37662f6c3)
+
+
+# Building Generative AI Application:
+1. Data Acquisition: Involves collecting the data can come from various sources such as 
+* Public data sets.
+* Web Scrapping,
+* User Generated content.
+or proprietary data and representative of target domain.
+
+2. Data Curation: This phase involves cleaning, filtering and organizing data that will be used to train and fine tunning LLM.
+
+-> 1 and 2 are Data preparation.
+3. Pre-Training = Founcation model as a starting point.
+The pre-training phase of an LLM involves exposing the model to a vast corpus of text data to facilitate the learning of language patterns, relationships, and representations.
+* This phase typically incorporates a foundational model as a starting point.
+
+
+4. Model customization. : Adaptation of generic model to the specific requirements of a given task or domain, thereby improving its accuracy, efficiency and effectiveness.
+
+5. Model Evaluation: Is the process of assessing the performance and effectiveness of a machine learning model. It involves the measuring of how well the model is learned from the training data and how accurately it can make predictions on unseen or new data.
+
+6. Inference - > process inputs data and produces output. It is deployed and produces output such as classifications, predictions,  or recommendations depending on the specific task it was trained for.
+
+7. Guardrails -> Crucial for fostering responses for AI practices and mitigating the risks associated with the misuse.
+
+- 
+* 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
  
