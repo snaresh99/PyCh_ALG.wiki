@@ -88,10 +88,22 @@ Guiding Principle #2:
 - if you are running the crucial loop, your start up's survival depends on, by all means optimize the constant like crazy. 
 - The point is just that understanding tiny constant factors in the analysis is an inappropriate level of granularity for the kind of algorithm analysis we are doing in this course.
 
+![image](https://github.com/user-attachments/assets/9de65d6c-f56c-4887-8618-2f850ccbb3f8)
+
+
 Guiding Principle #3:
 ++++++++++++++++++++
 * Asymptotic Analysis:
--> 
+-> We will focus on large input sizes. 
+- The performance of an algorithm as the size N of the input grows large, that is, tends to infinity. Now this focus on large input size is it was already evident when we interpreted our bound on merge sort. 
+- So, how did we describe the bound on the merge sort?
+- oh, well, it needs a number of operations proportional, a constant fact or times in log n.
+- And we very cavalierly declared that this was better than any algorithm which has quadratic dependence of its running time on the number of operations.
+- So for example, merge sort is better, faster algorithm than something like insertion sort, without actually discussing the constant factors at all. 
+- so mathematically. We are saying the running time of merge sort, which we know we can represent as the function. 
+                **6n log base 2 of n + 6n is better than any function which has a quadratic dependence on n. 
+- Even with a small constant like lets say 1/2 n squared which might roughly be the running time of insertion sort. And thisis a mathematical statement that is true if and only if n is sufficiently large once n grows large it is certainly true that the expression on the left is smaller than the expression onthe right but for small n the sp
+
 - 
 
 
