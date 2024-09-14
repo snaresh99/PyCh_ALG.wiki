@@ -79,8 +79,96 @@ In this case the input word provided by the user:
 
 # GPUs Power Generative AI and LLMs:
 - Generative AI driving the usage of GPUs
+How generative AI works?
+Data -> foundation model -> Tasks
+* Considers raw text, image, speech, code and 3D objects to question answering, image generation, audio generation, UI generation, 3D generation.
+
+* Un labeled data is abundant and diverse, such as the internet, social media platforms and or proprietary data sets.
+
+FOUNDATION MODEL which is trained on text data can be used to solve problems related to natural language processing such as question answering, information processing, etc.
+* The possibilities for foundation models can generate are endless and ingenuity of the users who apply them on different problems and domains.
+
+# Transformer Architecture:
+* Using the transformer architecture to establish relation ships between words.
+- Large language models LLMs utilize a specialized neural network known as the transformer to grasp patterns and relationships within textual data.
+- LLMs undergo pre-training on extensive text datasets and can be fine tuned for specific tasks.
+- The goal of the language model is to predict the next word in a sequence.
+
+The input prompt is broken down to smaller tokens that are then fed back into the model one word at a time.
+![image](https://github.com/user-attachments/assets/a5985cde-a953-4234-86f5-05affed0288a)
+
+The model then predicts the next word in a sequence that is received. This process continues. or the model determines predetermined stopping point.
+
+Tokes: smallest units of meaning in a language.
+a. words
+b. Characters
+- sub words
+c. symbols representing linguistic elements.
+
+The transformer model architecture empowers the LLM to comprehend and recognize relationships and connections between token and concepts using a self attention mechanism.
+- This mechanism assigns a score, commonly referred to as a weight to a given item.
+![image](https://github.com/user-attachments/assets/861b2d7d-35ae-4f6c-a277-0a5782519300)
+
+
+# Generative AI:
+Generative AI often involves complex mathematical operations and require intensive computations. 
+* GPUs are designed to produce highly effective for parallel processing.
+* This parallelism enables faster training and inference times for generative AI models compare to traditional CPUs.
+* GPU's excel in parallel processing matrix operations, memory capacity and memory bandwidth , making them an ideal choice for powering up generative AI.
+* They significantly accelerate the training and inference processes enable working with large scale models and support real time applications.
+* Chat GPT. Nvidia GPU's for weeks.
+* CHAT GPT was trained on 10000 NVIDIA GPU's for weeks.
+
+Its very important to address various technical, ethical and regulatory issues. Its our responsibility to implement guardrails or rules to mitigate inappropriate outcomes.
+
+* Data privacy and security.
+* Generative AI in Medical and Financial sectors should be monitored very closely.
+
+Generative AI's are as biased as humans are as they are being trained by humans.
+![image](https://github.com/user-attachments/assets/36c45a19-f9d7-404d-baa3-dcb343dd272d)
+
+# Practical Application in Enterprise:
+* Artificial intelligence that holds immense potential for addressing various challenges faced by enterprises.
+* Many previous customers have explored AI using traditional classification named entity recognition, or NER or natural language processing (NLP tasks).  
+* There is a gradual migration towards large language models towards these familiar tasks.
+
+* As organizations become more acquainted with Large Language Models they are increasingly recognizing the value of generative AI and expanding its applications across various workloads.
+
+![image](https://github.com/user-attachments/assets/e1a30dc2-5f42-4f5e-8df5-07b1f432e797)
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+* 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
 
 - 
+
+
+
+
 
 
 
