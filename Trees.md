@@ -154,6 +154,37 @@ def preorder(self):
         self.rightChild.preorder()
 
 
+Pre-Order Best Implementation:
++++++++++++++++++++++++++++++++
+* Implementing preorder as an external function is probably better in this case.
+* The reason is that you very rearely want to just traverse the tree.
+in most cases you are going to want to accomplish something else while using one of the basic traversal patterns.
+* we will write the rest of the traversals as external functions.
+
+Post Order Traversal:
+++++++++++++++++++++
+The algorithm for the post order traversal is nearly identical to preorder except that we move the call to print to the end of the function.
+
+def postorder(tree):
+    if tree! = None:
+        postorder(tree.getLeftChild())
+        postorder(tree.getRightChild())
+        print(tree.getRootVal())
+
+In Order Traversal:
+++++++++++++++++++
+* In the inorder traversal we visit the left subtree, followed by the root, and finally the right subtree,
+* Notice that in all three of the traversal functions we are simply changing the position of the print statement with respect to the two recursive function calls.
+
+def inorder(tree):
+    if tree != None:
+        inorder(tree.getLeftChild())
+        print(tree.getRootVal())
+        inorder(tree.getRightChild())
+
+
+
+
 
 
 
