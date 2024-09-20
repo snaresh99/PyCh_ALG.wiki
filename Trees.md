@@ -115,6 +115,51 @@ List of lists
 
 ![image](https://github.com/user-attachments/assets/c03f73ba-d3bd-4b7e-b6ce-1c41b5e35eea)
 
+# Tree Traversal:
+* Tree traversal
+* Preorder
+* inorder
+* post order
+
+Tree Traversal
++++++++++++++
+* There are three commonly used patterns to visit all the nodes in a tree.
+* The difference between these patterns is the order in which each node is visited (a traversal)
+* The three traversals we will look at are preorder, in order, post order.
+
+# Pre Order Traversal
+* In Pre order traversal, we visit the root node first, then recursively do a pre order traversal of the left subtree, followed by a recursive pre order traversal of the right sub tree.
+* In an in order traversal, we recursively do an inorder traversal on the left subtree, visit the root node, and finally do a recursive inorder traversal of the right sub tree.
+* In  a post order traversal, we recursively do a post order traversal of the left subtree and the right sub tree followed by a visit to the root node.
+
+Pre-Order Recursive Implementation:
+==================================
+* Base case is simply to check if the tree exists.
+* if the tree parameter is None, then the function returns without taking any action.
+
+def preorder(tree):
+    if tree:
+        print(tree.getRootVal())
+        print(tree.getLeftChild())
+        print(tree.getRightChild())
+
+Pre-order implementation:
++++++++++++++++++++++++
+
+def preorder(self):
+    print(self.key)
+    if self.leftChild():
+        self.leftChild.preorder()
+    if self.rightChild():
+        self.rightChild.preorder()
+
+
+
+
+
+
+
+
 
 
 
