@@ -192,7 +192,35 @@ What is a priority queue?
 * The classic way to implement a priority queue is using a data structure called binary heap.
 * A binary heap will allow us to both enqueue and dequeue items in O(logn).
 * The binary heap has two common variations: The min heap, in which the smallest key is always at the front, and the max heap, in which the largest key is always at the front.
-* 
+
+# Binary Heap Operations:
+++++++++++++++++++++++++++
+The basic operations we will implement for our binary heap are as follows:
+* BinaryHeap(): Creates a new, empty, binary heap.
+* insert(k) adds a new item to the heap.
+* findMin() returns the item with the minimum key value, leaving item in the heap.
+* delMin() returns the item with the minimum key value, removing the item from the heap.
+* isEmpty() returns true if the heap is empty, false otherwise.
+* size() returns the number of items in the heap.
+* buildHeap(list) builds a new heap from a list of keys.
+
+* in order to make our heap work efficiently, we will take advantage of the logarithmic nature of the binary tree to represent our heap.
+* in order to guarantee logarithmic performance we must keep our tree balanced.
+* A balanced binary tree has roughly the same number of nodes in the left and right subtrees of the root.
+* in our heap implementation we keep the tree balanced by creating a complete binary tree.
+* A complete binary tree is a tree in which each level has all of its nodes.
+
+![image](https://github.com/user-attachments/assets/2355d79e-f0b9-4dbe-abb2-a4c4cfeb2fef)
+
+![image](https://github.com/user-attachments/assets/4e2e0881-9cb2-4d70-aaae-20d9fcf289c2)
+
+
+
+
+
+
+
+
 
 
 
