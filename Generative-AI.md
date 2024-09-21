@@ -225,7 +225,11 @@ At the pinacle of this platform, nvidia has developed AI foundations a set of to
 
 Image generation using Generative AI:
 * Image generation: This technology allows you to create images from text descriptions using powerful AI models..
-*
+
+Quiz:
+![image](https://github.com/user-attachments/assets/4bbfb545-e624-45bb-9804-7d7d5b01eed0)
+![image](https://github.com/user-attachments/assets/57a8e7c8-cdcd-47fb-a948-fbd8a22983eb)
+
 # Accelerating AI for Dedicated GPU's
 
 
