@@ -203,7 +203,43 @@ The pre-training phase of an LLM involves exposing the model to a vast corpus of
 
 6. Inference - > process inputs data and produces output. It is deployed and produces output such as classifications, predictions,  or recommendations depending on the specific task it was trained for.
 
-7. Guardrails -> Crucial for fostering responses for AI practices and mitigating the risks associated with the misuse.
+7. Guardrails -> Crucial for fostering responses for AI practices and mitigating the risks associated with the misuse or misinterpretation of the generated text. It helps to be ethical, safe, responsible use of the model.
+
+The nvidia AI plaform is built on robust software and versatile and high quality enterprise grade support.
+This combination allows nvidia to provide a fully production ready generative AI solution to empower enterprises to develop custom large language models for diverse application.
+* Multi modal use cases
+* Healthcare
+* Life sciences and visual content creation.
+
+At the pinacle of this platform, nvidia has developed AI foundations a set of tools and services designed enterprise level generative ai.
+
+* These tools allows customizations across various use cases from text-based applications through nvidia nemo visual content creation.
+* Nvidia picasso.
+* Biological computations using nvidia Bio Nemo.
+* These services are layered atop of the nvidia ai enterprise, a software suite that streamlines the development and deployment of generative AI, computer vision, and speech ai, allowing organizations to focus more on extracting valuable insights and less on maintenance and tunning.
+* at the base of technological pyranic, lies the nvidia accelerated compute infrastructure, which is flexible and versatile.
+* it can operate any where be it on a cloud platforms or on premises.
+* Explain what generative ai is and how technology works.
+* Discuss at a high level the main concepts of LLMs
+* Describe the steps required for enterprises to unlock new opportunities for their business.
+
+Image generation using Generative AI:
+* Image generation: This technology allows you to create images from text descriptions using powerful AI models..
+*
+# Accelerating AI for Dedicated GPU's
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 - 
 * 
