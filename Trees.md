@@ -225,6 +225,25 @@ Class BinHeap:
 * The next method we will implement is insert. The easiest, and most efficient, way to add an item to a list is to simply append the item to the end of the list.
 - The good news about appending is that it guarantees that we will maintain the complete tree property.
 - The bad news about appending is that we will very likely violate the heap structure property.
+- However, it is possible to write a method that will allow us to regain the heap structure property by comparing the newly added item with its parent.
+- if the newly added item is less than its parent, then we can swap the item with its parent.
+- let's see the series of swaps needed to percolate the newly added item up to its proper position in the tree!
+
+Swap1:
+
+![image](https://github.com/user-attachments/assets/362c0e51-e737-48d8-b09a-c95a1b01a3f6)
+
+![image](https://github.com/user-attachments/assets/599f6cb8-e1fe-43ef-a8ec-122259f30c10)
+
+Swap2:
+![image](https://github.com/user-attachments/assets/3e00c460-318c-4a57-bc54-21e94646be9b)
+
+* Notice that when we percolate an item up, we are restoring the heap property between the newly added item and the parent.
+* we are also preserving the heap property for any siblings.
+* of course, if the newly added item is very small, we may still need to swap it up another level.
+* in fact, we may need to keep swapping until we get to the top of the tree.
+
+
 
 
 
