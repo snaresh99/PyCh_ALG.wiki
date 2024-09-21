@@ -182,6 +182,21 @@ def inorder(tree):
         print(tree.getRootVal())
         inorder(tree.getRightChild())
 
+# Priority Queues with Binary Heaps:
+What is a priority queue?
+* One important variation of a queue is called a priority queue.
+* A priority queue acts like a queue in that you dequeue an item by removing it form the front.
+* However, in a priority queue the logical order of items inside a queue is determined by their priority.
+* The highest priority items are at the front of the queue and the lowest priority items are at the back.
+* When you enqueue an item on a priority queue, the new item may move all the way to the front depending on its priority.
+* The classic way to implement a priority queue is using a data structure called binary heap.
+* A binary heap will allow us to both enqueue and dequeue items in O(logn).
+* The binary heap has two common variations: The min heap, in which the smallest key is always at the front, and the max heap, in which the largest key is always at the front.
+* 
+
+
+
+
 
 
 
