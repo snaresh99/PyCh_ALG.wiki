@@ -214,6 +214,23 @@ The basic operations we will implement for our binary heap are as follows:
 
 ![image](https://github.com/user-attachments/assets/4e2e0881-9cb2-4d70-aaae-20d9fcf289c2)
 
+Binary Heaps Implementation:
+* Start off with our list representation code.
+Class BinHeap:
+    def __init__(self):
+        self.heapList = [0] # Initilize the current list
+        self.currentSize = 0 # Really just for simplyfy and call the other methods later on.
+
+* The next method we will implement is insert. The easiest, and most efficient , way to add an intem to a list is to simply append the item to the end of the list.
+* The next method we will implement is insert. The easiest, and most efficient, way to add an item to a list is to simply append the item to the end of the list.
+- The good news about appending is that it guarantees that we will maintain the complete tree property.
+- The bad news about appending is that we will very likely violate the heap structure property.
+
+
+
+
+
+
 
 
 
