@@ -114,6 +114,20 @@ Guiding Principle #3:
 ![image](https://github.com/user-attachments/assets/8db9ea50-3f91-4b8f-a933-04afebf1fc63)
 
 ![image](https://github.com/user-attachments/assets/b92e15c1-b4ee-47da-bdf9-8cbe9b08c1af)
+![image](https://github.com/user-attachments/assets/172ef32c-03d5-42fd-b926-d4968a37c130)
+
+What is a fast algorithm?
+++++++++++++++++++++++++
+This course: Adopt these three biases as guiding principles:
+-> Fast Algorithm ~~ worst case running time grows slowly with input size.
+
+So on the left hand side is clearly what we want. Okay, we want algorithms which run quickly if we implement them. And on the right hand side is a proposed mathematical surrogate of a fast algorithm. 
+
+Right, the left hand side is a not a mathematical definition. The right hand side is, as well become clear in the next set of lectures. So we're identifying fast algorithms, which those that have good asymptotic running time which grows slowly with the input size.
+- Now what would we want from a mathematical devinition> We'd want a sweet spot. On one hand we want something we can actually reason about. This is why we zoom out and suint and ignore things like constant factors and lower terms.
+- We can't keep track of everything. Otherwise we'd never be able to analyze stuff.
+- on the other hand we don't want to throw out the baby with the bath water, we want to retain predictive power and this turns out this definition turns
+-> Fast Algorithm ~~ worst case running time grows slowly with input size.
 
 
 
