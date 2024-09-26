@@ -104,7 +104,19 @@ Guiding Principle #3:
                 **6n log base 2 of n + 6n is better than any function which has a quadratic dependence on n. 
 - Even with a small constant like lets say 1/2 n squared which might roughly be the running time of insertion sort. And thisis a mathematical statement that is true if and only if n is sufficiently large once n grows large it is certainly true that the expression on the left is smaller than the expression onthe right but for small n the sp
 
+- 6n log base 2 n + 6 is better than any function which is quadratic dependence on n. Even one with a small constant like  lets say 1/2n squared which might roughly be the running time of insertion sort. And this is a mathematical statement that is true if and only if n is sufficiently large once n grows large it is certainly true that the expression on the left is smaller than the expression on the right but for small n.
+- n the expression on the right is actually going to be smaller because of the smaller leading term so in saying that merge sort is superior to insertion sort the bias is that we are focusing on problems with a large n so the question you should have is that reasonable is that a justified assumption to focus on large input sizes and the answer is certainly yes. So the reason we focus on large input sizes is because, frankly, those are the only problems which are even, which are at all interesting. if all you need to do is sort 100 numbers, use whatever method you want, and its gonna happen instantaneously on modern computers. You don't need to know say the divide and conquer paradigm, if all you need to do is sort 100 numbers. so one thing you might be wondering is if, with computers getting faster all the time according to moore's law, if really, it doesn't even matter to think about algorithmic analysis, if eventually all problem sizes will just be trivially solvable on super fast computers. But, in fact, the opposite is true. Moore's law, with computers getting faster, actually says that our computational ambitions will naturally grow.
+- we naturally focus on ever larger problem sizes. And the gulf between an n squared algorithm and an m log n algorithm will become ever wider.
+- only big problems are interested.
+- A different way to think about it is in terms of how much bigger a problem size you can solve. As computers get faster. If you are using an algorithm with a running time which is proportional to the input size then the computers get faster by a factor of four then you can solve problems what are factor of four or larger.
+- whereas if you are using an algorithm whose running time is proportional to the square of the input size then a computer gets faster by a factor of four, you can only solve double the problem size and welll see even starker examples in this gulf.
 - 
+![image](https://github.com/user-attachments/assets/8db9ea50-3f91-4b8f-a933-04afebf1fc63)
+
+![image](https://github.com/user-attachments/assets/b92e15c1-b4ee-47da-bdf9-8cbe9b08c1af)
+
+
+
 
 
 
