@@ -310,131 +310,22 @@ GPU in comparison:
 3. Modern GPU's have huge number of compute cores over 10,000 for some of the latest cards. However, these compute cores  don't have the complex logic for prefetching data, for  example, so instead  the GPU deals with the issue of latency by hiding it with computation.
 4. Essentially, we assign the GPU more tasks than its physical cores can handle. Contrast to the approach taken with the CPU.
 ![image](https://github.com/user-attachments/assets/13a33704-687b-4599-b163-4c58c2629b39)
-
-
-4. 
-
-3. 
-
-
-
-
-
--> 
-
-
-
--> 
-
--> 
-
-
--> 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-- 
-* 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+5. The GPU scheduler launches a thread that tries to execute an operation, for example, an addition. if the data is not ready for the thread to use it issues a fetch command to the memory and it stalls while waiting for the data to arrive.
+6. The schedule then moves on to another thread to executes instructions and so on so forth, creating a pipeline of issued instructions across series of threads.
+![image](https://github.com/user-attachments/assets/b2820051-f70b-4294-81a2-8e8ea36b86e3)
+7. Eventually, the original threads data is ready and continue its execution.
+8. This switching between the threads hides the latency between the threads of the memory fetching and the issuing of the instructions.
+9. Thus more work given to GPU to perform the easier it is for the scheduler to hide this latency. So what's needed is overlapping and concurrent threads. This contrasts with how we program for the CPU. Where allocate one or two threads per compute core.
+10. To support, the GPUs have very large register file to hold the state of the threads and switching between them happens at no time penalty, even, as often as every clock cycle.
+11. As such most of the silicon on a GPU is given over to computation rather than data movement giving them very efficient performance per watt. In addition, GPU has very high bandwidth in addition, A GPU has very high bandwidth main memory compared to CPU.
+12. As many applications are bandwidth bound rather than compute bound. This can deliver significant performance improvements.
+
+ 
  
 
 
 
-
-
-
-
-
-
-
-* 
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-- 
-
-
-
-
-
-
-
-
-
-- 
-
+9. 
 
 
 
