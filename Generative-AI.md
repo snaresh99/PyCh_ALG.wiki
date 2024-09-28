@@ -231,6 +231,39 @@ Quiz:
 ![image](https://github.com/user-attachments/assets/57a8e7c8-cdcd-47fb-a948-fbd8a22983eb)
 
 # Accelerating AI for Dedicated GPU's
+* History of GPU's: Graphics Processing Unit:
+- An electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images.
+- An electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images.
+- Hummans primarily rely on vision to process the information provided by computers.
+- Image on screen comprised of picture elements or pixels.
+- A pixel is the smallest unit of digital image.
+- Pixel characteristics include color, brightness and position.
+- Every pixel in an image must be processed at such a rate, that a human eye does not perceive any delays or inconsistencies as it absorbs the image being presented.
+- As display and computer technology have advanced screens now have more pixels leading to more realistic image representation.
+- Pixel density. The processing done behind the pixels is done by GPU.
+- Screen resolution has increased, the processing power representing each pixel has also increased.
+- GPU have become a fundamental building block in  computer architecture.
+- GPU architecture forms the core foundation for modern graphics processing:
+=> image of a typical GPU.
+=> At the heart of the chip are thousands of GPU cores.
+=> A Core is the component of the GPU that process data.
+=> On board cache memory typically acts as a cache storing copy of everything for quick reliable data access.
+=> Parallel processing is possible to the use of multiple cores.
+=> Closest to the cores is the high speed GPU's memory.
+=> This memory is designed specifically for GPU use and can be shared with other GPU's.
+![image](https://github.com/user-attachments/assets/71bf829a-6a41-4d84-b823-5d2350c094cc)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
