@@ -253,6 +253,34 @@ Quiz:
 => This memory is designed specifically for GPU use and can be shared with other GPU's.
 ![image](https://github.com/user-attachments/assets/71bf829a-6a41-4d84-b823-5d2350c094cc)
 
+# Rise of NVIDIA GPU Computing:
+->  The size of the state of the art AI models, has grown by three orders of magnitude.
+-> This growth in data and AI model sizes requires more compute, which is possible through GPU's but not through CPU's. It also requires tools to maximize performance and accelerate deployment.
+-> Nvidia is center of AI stack from architecture to platforms to cuda, from frameworks to the triton server and NGCGPU( N-G-C-G-P-U) computing has given the industry a path forward to keep up with the expected performance evolution.
+-> This success was achieved through highly specialized parallel processor design which permeates to the approach of system design and system software, algorithms, and optimized applications.
+=> Continuous optimizations between hardware and software produce ongoing performance gains.
+=> Key data center trends that also contributes to rise of GPU computing:
+* 100 million users-> Chat GPT.
+* Data center energy is exceeding 200 Tera Watts / year.
+* Data center represents about 2% of global energy usage. This percentage will be increased by 5%.
+Power constrained data center.
+* Why accelerated computing is the path forward:
+-> Moore's law will become obsolete.
+-> CPUs are simply unable to keep up with the complex work loads demands with accelerated computing. This limitation will only get worse as the size and complexity of models increase.
+-> Accelerated computing requires a comprehensive and integrated full stack approach.
+![image](https://github.com/user-attachments/assets/6e42ccdd-655b-4fd7-a48b-
+09c266588696)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
