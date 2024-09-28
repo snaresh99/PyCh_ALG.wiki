@@ -279,6 +279,62 @@ Power constrained data center.
 => Grace Hopper - GH 200 which will dwell into unit 7. Which focuses on compute platforms for AI.
 
 
+# Comparison between CPU's and GPU's.
+1. Central processing units or CPU's are a computer component designed to process complex instructions sets that execute code and manipulate data.
+2. Originally instructions were processed one at a time 
+in the processing unit of the chip called core.
+3. The core reads and executes the program instructions.
+4. As CPU Architecture evolved, multicore architecture were developed.
+![image](https://github.com/user-attachments/assets/cbebf1c3-301a-4e57-b3ee-e594a4039043)
+![image](https://github.com/user-attachments/assets/75d6e288-2afe-4487-a871-71e4cca7ae29)
+
+5. Multi core processors were developed. This allowed several instructions to be processed simultaneously which increased in processing performance.
+![image](https://github.com/user-attachments/assets/dd531453-cb73-4742-a62f-31d2ad39340a)
+
+GPU:
+1. GPUs are designed to execute simple instructions sets.
+2. Consequently the number of cores that can be built in a comparatively similar silicon area is much larger than with the CPU.
+![image](https://github.com/user-attachments/assets/f1279b0b-679a-443c-98fd-89da15341bb5)
+3. With relatively many more cores than CPU, A GPU allows processing many more simple instructions simultaneously.
+4. Both GPU's and CPU's are system components that work in tandem to process code and data.
+5. Over a last decade, CPU's have moved to multi core architecture, CPU's containing up to 128 cores with fast clock speeds.
+-> CPU's also has very large memory's However, the bandwidth of that memory relatively low which effects how quickly we can move data about.
+-> CPU's are designed to run multiple different applications concurrently. Each of these applications is assigned to a single thread or small number of thread and is scheduled in a time sliced manner to run on the CPU. This requires low latency to minimize the delay. This implies large caches to hold the data required by the threads and complex control logic to ensure the data is ready to go when thread is running.
+-> One consequence of this is that a large amount of silicon on a CPU is dedicated to data movement. Meaning that cPUs have relatively low performance per watt as a significant proportion of the energy is used for the data movement rather than actual calculations.
+-> In addition there are cache misses in order to try to access data, which isn't in the cache yet. Which could be or can be very detrimental to performance.
+![image](https://github.com/user-attachments/assets/5ee740af-b726-463d-8317-81916fac212e)
+
+GPU in comparison:
+1. A GPU is optimized for executing highly parallel tasks stemming from its roots.
+2. And in generating actual computer graphics where the same operation is applied to millions of pixels multiple times a second in order to render scenes.
+3. Modern GPU's have huge number of compute cores over 10,000 for some of the latest cards. However, these compute cores  don't have the complex logic for prefetching data, for  example, so instead  the GPU deals with the issue of latency by hiding it with computation.
+4. Essentially, we assign the GPU more tasks than its physical cores can handle. Contrast to the approach taken with the CPU.
+![image](https://github.com/user-attachments/assets/13a33704-687b-4599-b163-4c58c2629b39)
+
+
+4. 
+
+3. 
+
+
+
+
+
+-> 
+
+
+
+-> 
+
+-> 
+
+
+-> 
+
+
+
+
+
 
 
 
