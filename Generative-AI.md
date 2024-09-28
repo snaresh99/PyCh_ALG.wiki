@@ -268,8 +268,22 @@ Power constrained data center.
 -> Moore's law will become obsolete.
 -> CPUs are simply unable to keep up with the complex work loads demands with accelerated computing. This limitation will only get worse as the size and complexity of models increase.
 -> Accelerated computing requires a comprehensive and integrated full stack approach.
-![image](https://github.com/user-attachments/assets/6e42ccdd-655b-4fd7-a48b-
-09c266588696)
+![image](https://github.com/user-attachments/assets/61379683-426a-4b57-8609-34754c7b11d8)
+
+=> Full stack approach. 
+=> NVIDIA accelerated computing has increased the efficiency in training time for Large language models.
+=> Accelerated computing requires  a comprehensive, full stack approach that encompasses, hardware, software, and frameworks to harness the full potential for accelerators like GPU's for complex workloads.
+=> An NVIDIA AI platform with H100 GPUs set new time to train records at scale across every workload.
+=> This includes the new LLM workload where training times were reduced from days to hours. In the case of largest Language models  LLMs from months to weeks.
+=> NVIDIA continuously pushes the boundaries of GPU technology as demonstrated by the latest innovation.
+=> Grace Hopper - GH 200 which will dwell into unit 7. Which focuses on compute platforms for AI.
+
+
+
+
+
+
+
 
 
 
