@@ -176,8 +176,18 @@ for i = 1 to n:
 return False
 
 Question: What is the running time of an algorithm a- O(1), b-O(logn), c-O(n), d-O(nsquared - N62).
+Answer: The answer is c, the O(n), or we would say that the running time of this algorithm is linear in the input length n.
+- Why is that? Well let's think about how many operations this piece of code is going to execute. Actually, the lines of code executed is going to depend on the input.
+- It depends on whether or not the target t is contained in the array a, and if so, where in the array a it lies.
+- But, in the worse case, this code will do an unsuccessful search. 
+- T will not be in the array and the code will scan through the entire array A and return False. 
+- The number of operations then is a constant.
+- There's some initial setup perhaps and may be it's an operation to return this final boolean value, but outside of that constant which will get suppressed in the big  annotation, it does a constant number of operations per entry in the array.
+- And you could argue about what the constant is, if it's 2, 3, 4 operations per entry in the array, but the point is whatever that constant is 2, 3, or 4 it gets conveniently suppressed by the big o notation. So as a result total number of operations will be linear in n, and so the Big O notation will just be O(n).
 
+ 
 ![image](https://github.com/user-attachments/assets/c7557e6e-72be-43d6-8a19-7eb0b415da45)
+
 
 
 
