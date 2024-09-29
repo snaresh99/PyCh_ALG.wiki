@@ -149,6 +149,45 @@ Right, the left hand side is a not a mathematical definition. The right hand sid
 - Well lower order terms basically by definition become increasingly irrelevant as you focus on larger inputs, which we have argued are the interesting inputs, theones where algorithmic ingenuity is important. As far as constant factors these are going to be highly dependent on the details of the environment, the compiler, the language and so on.
 - As far as constant factors these are going to be highly dependent on the details of the environment, the compiler, the language and so on.
 
+Importance: Vocabulary for the design and analysis of algorithms ( e.g., big-oh notation).
+-> The reason this vocabulary is so ubiquitous, is that it identifies a sweet spot for discussing high level performance of algorithms.
+![image](https://github.com/user-attachments/assets/a8ef8707-dcec-4446-8ca2-37f54be6ad84)
+
+Asymptotic Analysis - High level idea: Suppress constant factors and lower order terms.
+* Suppress constant factors and lower order terms
+* Lower order terms: basically by definition become increasingly irrelevant as you focus on large inputs. Which as we've argued are the interesting inputs, the ones where algorithmic ingenuity is important.
+
+![image](https://github.com/user-attachments/assets/ddbc7515-a9e0-44a1-9ae9-e7d61e156dc5)
+Here's an example. Remember when we analyzed the merge sort algorithm? We gave an upper bound on its running time that was 6 times n log n plus 6n where n was the input length, the number of numbers in the input array. So, the lower order term here is the 6n.
+- That's growing more slowly than nlogn we just drop that. And then the leading constant factor is the 6 so we suppress that as well after 2 suppressions we'r left with a much simpler expression nlogn.
+- The terminology would then be to say that the running time of merge search is big o of nlogn. So in other words when you way that an algorithms is big O of some function what you mean is that after you drop the lower order terms and suppress the leading constant factor, you are left with the function f(n). 
+![image](https://github.com/user-attachments/assets/7bea3589-0cb2-4371-8024-68b1720cfb93)
+
+- So to be clear we are not asserting the constant factors never matter when you are designing an algorithm , analyzing algorithms. Rather, i'm just saying that when you think about high-level algorithmic approaches, when you want to make a comparison between fundamentally different ways of solving a problem. Asymptotic analysis is often the right tool for giving you guidance about which one is going to perform better, especially on reasonably large inputs. Now, once you've committed to a particular algorithmic solution to a problem of course you might want then work harder to improve the leading constant factor, perhaps even to improve the lower order terms.
+- By all means, if the future of your startup depends on how efficiently you implement some particular set of lines of code, have at it. Make it as fast as you can. 
+
+
+Four simple examples:
+1. One Loop:
+-Problem: Searching array A ocntain the integer t?
+given A (array of length n) and t (an integer)
+for i = 1 to n:
+    if A[i] == t return True
+return False
+
+Question: What is the running time of an algorithm a- O(1), b-O(logn), c-O(n), d-O(nsquared - N62).
+
+![image](https://github.com/user-attachments/assets/c7557e6e-72be-43d6-8a19-7eb0b415da45)
+
+
+
+
+
+
+
+
+
+
 
 
 
