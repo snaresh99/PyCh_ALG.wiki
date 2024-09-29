@@ -184,9 +184,22 @@ Answer: The answer is c, the O(n), or we would say that the running time of this
 - The number of operations then is a constant.
 - There's some initial setup perhaps and may be it's an operation to return this final boolean value, but outside of that constant which will get suppressed in the big  annotation, it does a constant number of operations per entry in the array.
 - And you could argue about what the constant is, if it's 2, 3, 4 operations per entry in the array, but the point is whatever that constant is 2, 3, or 4 it gets conveniently suppressed by the big o notation. So as a result total number of operations will be linear in n, and so the Big O notation will just be O(n).
-
  
 ![image](https://github.com/user-attachments/assets/c7557e6e-72be-43d6-8a19-7eb0b415da45)
+
+The total number of operations is big oh of n  is O(n):
+Example 2 Two loops:
++++++++++++++++++++
+Given A, B (arrays of length n ) and t an integer [ does A or B contain t?]
+![image](https://github.com/user-attachments/assets/7ee076ae-ad7a-4930-869f-2a148f02248b)
+
+We actually count the number of operations it won't be exactly the same as the last time it will be roughly twice as many operations.
+- As the previous piece of code. That's because we have to search two different arrays, each of length n. So what ever work we did before. We now do it twice as many times. of course, that two (2 O(n)) being constant independent of the input length n, is going to get suppressed once passed a big o notation. So this like the previous algorithm, is a liner time algorithm. It has running time big O of n.
+
+
+
+
+
 
 
 
