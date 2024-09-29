@@ -130,6 +130,31 @@ Right, the left hand side is a not a mathematical definition. The right hand sid
 -> Fast Algorithm ~~ worst case running time grows slowly with input size.
 
 
+# Asymptotic Analysis:
+- This is the language by which every serious computer programmer and computer scientist discusses the high level performance of computer algorithms.
+- Analysis provides basic vocabulary for discussing the design and analysis in algorithms.
+- More, it is a mathematical concept it is by no means math for maths sake.
+- You will very frequently hear serious programmers saying that such and such code runs O(n) time, where such and such other code runs in O(n^2) n squared times.
+- It is important to know what programmers mean when they make statements like that.
+- The reason this vocabulary is so ubiquitous, is that it identifies a sweet spot for discussing the high level performance of algorithms.
+- What is meant by that is, it is on the one hand coarse enough to suppress all of the details that you want to ignore. Details that depend on the choice of architecture, the choice of programming language, the choice of compiler and so on.
+- On the other hand its sharp enough to be useful. In particular, to make predictive comparisons between different high level algorithmic approaches to solving a common problem. 
+- This is going to be especially true for large inputs. And  remember as we discussed in some sense. Large inputs are the interesting ones. Those are the ones for which we need algorithmic enginuity.
+- For example, Asymptotic analysis will allow us to differentiate between better and worse approaches to sorting. Better and worse approaches to multiplying two integers and so on. 
+- Now most serious programmers if you ask them, what's the ideal with asymptotic analysis anyways? They'll tell you reasonably, that the main point is to suppress both leading constant factors and lower order terms. 
+* Suppress leading constant factors and lower order terms. Now as we'll see there's more to aymptotic analysis than just these seven words here but long term, ten years from now, if you only remember seven words about asymptotic analysis I'll be reasonably happy if these are the seven words that you remember.
+- So how do we justify adopting a formalism which essentially by definition "Suppress constant factors and lower order terms"
+- Suppress constant factors and lower order terms.
+- Well lower order terms basically by definition become increasingly irrelevant as you focus on large inputs.
+- Well lower order terms basically by definition become increasingly irrelevant as you focus on larger inputs, which we have argued are the interesting inputs, theones where algorithmic ingenuity is important. As far as constant factors these are going to be highly dependent on the details of the environment, the compiler, the language and so on.
+- As far as constant factors these are going to be highly dependent on the details of the environment, the compiler, the language and so on.
+
+
+
+
+
+
+
 
 
 
