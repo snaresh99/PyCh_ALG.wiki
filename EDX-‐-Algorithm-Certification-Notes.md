@@ -195,6 +195,19 @@ Given A, B (arrays of length n ) and t an integer [ does A or B contain t?]
 
 We actually count the number of operations it won't be exactly the same as the last time it will be roughly twice as many operations.
 - As the previous piece of code. That's because we have to search two different arrays, each of length n. So what ever work we did before. We now do it twice as many times. of course, that two (2 O(n)) being constant independent of the input length n, is going to get suppressed once passed a big o notation. So this like the previous algorithm, is a liner time algorithm. It has running time big O of n.
+- Let's look at a more interesting example of two loops where rather than processing each loop in sequence they're going to be nested.
+- In particular let's look at the problem of searching whether two given input arrays each of length n contain a common number.
+- The code that we are going to look at for solving this problem is the most straightforward one you can imagine where we just compare all possibilities.
+- so for each index i into the array a and each index j into the array b, we just see if A [i] is the same number as B[j]. if it is we will return true. else if we exhaust all of the possibilities without ever finding equal elements then we are save in returning false.
+- 
+![image](https://github.com/user-attachments/assets/c50e65be-1fc1-4be0-9344-8ae504574b3a)
+
+- This time, the answer has changed. For this piece of code, the running time is not big O of n, but it is Big O of n squred.
+- So we might also call this a quadratic time algorithm.
+- so this is one of those kinds of algorithms where, if you double the input length. Then the running time of the algorithm will go up by a factor of 4 rather than by a factor of 2 like in the previous two pieces of code.
+- 
+
+
 
 
 
