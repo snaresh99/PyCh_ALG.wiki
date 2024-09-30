@@ -311,21 +311,60 @@ GPU in comparison:
 4. Essentially, we assign the GPU more tasks than its physical cores can handle. Contrast to the approach taken with the CPU.
 ![image](https://github.com/user-attachments/assets/13a33704-687b-4599-b163-4c58c2629b39)
 5. The GPU scheduler launches a thread that tries to execute an operation, for example, an addition. if the data is not ready for the thread to use it issues a fetch command to the memory and it stalls while waiting for the data to arrive.
-6. The schedule then moves on to another thread to executes instructions and so on so forth, creating a pipeline of issued instructions across series of threads.
+6. The scheduler then moves on to another thread to executes instructions and so on so forth, creating a pipeline of issued instructions across series of threads.
 ![image](https://github.com/user-attachments/assets/b2820051-f70b-4294-81a2-8e8ea36b86e3)
 7. Eventually, the original threads data is ready and continue its execution.
-8. This switching between the threads hides the latency between the threads of the memory fetching and the issuing of the instructions.
+8. This switching between the threads hides the latency of the memory fetching and the issuing of instructions. Thus, the more work given to the GPU  to perform the easier it is for the scheduler to hide the latency. So what's needed is many overlapping concurrent threads. This contrasts with how we program for the CPU where we typically allocate one or two threads per compute core. . This contrasts with how we program for the CPU where we typically allocate one or two threads per compute core.  between the threads of the memory fetching and the issuing of the instructions.
 9. Thus more work given to GPU to perform the easier it is for the scheduler to hide this latency. So what's needed is overlapping and concurrent threads. This contrasts with how we program for the CPU. Where allocate one or two threads per compute core.
 10. To support, the GPUs have very large register file to hold the state of the threads and switching between them happens at no time penalty, even, as often as every clock cycle.
-11. As such most of the silicon on a GPU is given over to computation rather than data movement giving them very efficient performance per watt. In addition, GPU has very high bandwidth in addition, A GPU has very high bandwidth main memory compared to CPU.
+
+What is a clock cycle?
+*  A clock cycle in compute programs refers to the smallest unit of time in which a computers central processing unit (CPU) performs its basic operations, such as:
+a. Fetching
+b. Decoding
+c. or Executing instructions.
+=> It is a single pulse of the clock signal that co-ordinates the actions of the processor.
+=> It is a single pulse of the clock signal that co-ordinates the actions of the processor.
+Key concepts:
+- Clock signal: A series of regular electrical pulses that synchronize the actions of the CPU.
+- CPU clock speed: Measured in hertz (Hz), it indicates how many clock cycles occur per second. for example, a 3.5 GHz processor completes 3.5 billion clock cycles per second.
+- Instruction execution: Each CPU instruction may take several clock cycles to complete,  depending on the complexity of the operation and the architecture of the cpu.
+- Instruction execution: Each CPU instruction may take several clock cycles to complete depending on the complexity of the operation and  the architecture of the CPU.
+- in simple terms, the clock cycle is the heartbeat of the CPU, with each cycle marking the opportunity for the CPU to perform small piece of work.
+- the more cycles per second (higher clock speed), the faster the processor can potentially execute instructions.
+
+11. As such most of the silicon on a GPU is given over to computation rather than data movement giving them very efficient performance per watt. In addition, GPU has very high bandwidth (main memory) compared to CPU.  in addition, A GPU has very high bandwidth main memory compared to CPU.
 12. As many applications are bandwidth bound rather than compute bound. This can deliver significant performance improvements.
+- As many applications are bandwidth bound rather than compute bound. This can deliver significant performance improvements.
+![image](https://github.com/user-attachments/assets/ab5f0bab-d2b2-4808-abc6-815265f49394)
 
- 
- 
+13. The additional bandwidth though, comes at a cost. With GPU memory being significantly faster, but relatively smaller.
+- For example, the H100 GPU has an 80 Gigabytes memory, large for a GPU, but small compared to the CPU. However, it runs at a massive two terabytes per second bandwidth, pretty much an order of a magnitude faster than the CPU memory.
+![image](https://github.com/user-attachments/assets/0132498e-7888-4a7f-8442-9d7495e54dd6)
+
+
+- Let's dive deeper to understand how GPU acceleration works?
+*  A Typical application has parts which need to be executed sequentially and parts can be executed in parallel.
+* A typical application has parts which need to be executed sequentially and parts which can be executed in parallel.
+* Although the parallel parts may only be a small part of the overall application they're the most compute intensive functions. Therefore, by executing them in parallel on a GPU, we can see huge increases in performance, often orders of magnitude faster than on a CPU alone.
+* There are many algorithms used across a huge range of domains which can be parallelized and thus see significant performance improvements from this approach.
+* There are many algorithms used across a huge range of domains which can be parallelized and thus see significant performance improvements from this approach.
+* Let's contrast how data is processed by a CPU and GPU.
+![image](https://github.com/user-attachments/assets/254b39db-1535-4b4d-aff8-3c263beb3e80)
+
+# Simple Process Flow:
++++++++++++++++++++++
+
+* Lets consider how the flow of data occurs for those tasks that are offloaded between the CPU and GPU.
+* Note that CPU and GPU are two 
 
 
 
-9. 
+
+
+
+
+
 
 
 
