@@ -231,7 +231,9 @@ so, all we gott a do is figure out how many iterations thee are of this double f
 * T(n) is the worst case running time of an algorithm, as a function of the input size, n. So the question I wanna answer for you is that what does it mean when we say a function T(n), is big oh of f(n) or
 * For starters let's begin with an english definition. What does it mean for a function to be a big-oh of f(n)?
 => It means for eventually for all sufficiently large values of n, it's bounded above by a constant multiple of f(n).
+![image](https://github.com/user-attachments/assets/a272e0f2-cd5d-478b-933d-e9f04a025e0f)
 
+![image](https://github.com/user-attachments/assets/ffc6f16e-35f3-44d2-836f-e08f7655d073)
 
 - 
 
