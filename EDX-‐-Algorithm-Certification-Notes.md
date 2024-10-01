@@ -206,8 +206,37 @@ We actually count the number of operations it won't be exactly the same as the l
 - So we might also call this a quadratic time algorithm.
 - so this is one of those kinds of algorithms where, if you double the input length. Then the running time of the algorithm will go up by a factor of 4 rather than by a factor of 2 like in the previous two pieces of code.
 - 
+Example : Two nested loops:
+++++++++++++++++++++++++++
+Problem: Does array A have duplicate entries?
+given array A of length n
+for i - 1 to n:
+    for h = i +1 to n
+       if A[i] == A[j] return True
+
+return False
+
+Question is running time?
+a O(1), B: O(logn)
+C:O(n), DO(n^2) (n squared).
+
+Explanation: This piece of code above is also has a quadratic running time. So what i hope was clear. 
+Whatever the running time of this piece of code is. It is proportional to the number of iterations of this double for loop. Like in all the examples, we do constant work per iteration.
+
+We don't care about the constant. It gets suppressed by the big o notation.
+so, all we gott a do is figure out how many iterations thee are of this double for loop. My clam is that there is roughly n squred over two iterations of this double for loop.
+
+#Big Oh Notation and Asymptotic Analysis
+* Big Oh notation concerns functions defined on the positive integers, we'll call it T(n).
+* T(n) is the worst case running time of an algorithm, as a function of the input size, n. So the question I wanna answer for you is that what does it mean when we say a function T(n), is big oh of f(n) or
+* For starters let's begin with an english definition. What does it mean for a function to be a big-oh of f(n)?
+=> It means for eventually for all sufficiently large values of n, it's bounded above by a constant multiple of f(n).
 
 
+- 
+
+
+    
 
 
 
