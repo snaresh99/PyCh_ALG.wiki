@@ -235,7 +235,49 @@ so, all we gott a do is figure out how many iterations thee are of this double f
 
 ![image](https://github.com/user-attachments/assets/ffc6f16e-35f3-44d2-836f-e08f7655d073)
 
-- 
+# Big Oh English Definition:
+* Big oh notation concerns functions defined on the positive integers, we'll call it T(n). We are gonna be concerned about the worst case running time of an algorithm, as a function of the input size n. So, the question i wanna answer for you in the rest of this vide, is what does it mean when we say a function, T(n) is big oh of f(n). or hear f(n) is some basic function.
+* T(n) is big oh of f(n). Here, f(n) is some basic function, like for example n log n.
+f(n)  = nlogn.
+* For starts what does it mean for a function to be big oh of f(n)? it means eventually for all sufficiently large values of n, it is bounded above by a constant multiple of f(
+* It means for a function to be big oh of f(n), it means eventually for all sufficiently large values of n, it is bounded above by a constant multiple of f(n). Let's think about it in couple other ways. So next i'm gonna translate this English definition into picture and then i will translate it into formal mathematics.
+
+![image](https://github.com/user-attachments/assets/ec9cd091-5d15-4ee1-9591-9d6948a6885c)
+
+![image](https://github.com/user-attachments/assets/4a9f5d53-8a73-4cf7-aa84-988714b5b911)
+In the english definition, c obviously quantifies the constant multiple of f(n), and n0 is quantifying sufficiently large, that's the threshold beyond which we insist that, c times f(n) is an upper bound of T(n).
+
+We insist that c times f(n) is upper bound on T(n). 
+* That's the formal definition, the way to prove that something's bigger of f(n) you exhibit these two constants c and n0 and it better be the case that for all n at least n0, c times f(n) upper-bounds T(n).
+* One way to think about it if you're trying to establish that something is big oh of some function its like you are playing a game.
+* These constants are independent of n. c and n0(not) are independent of n.
+
+Number of examples:
++++++++++++++++++++
+* These examples serve as a sanity check that the big o notations doing what it's intended purpose is. namely to suppress low order factors and low order terms. Obviously, these simple examples will also give us some facility with the definition. 
+
+Claim:
+![image](https://github.com/user-attachments/assets/cd7e9e49-17b6-4adc-9e31-77519971a81a)
+
+As far as you know, what this claim is saying, it's just saying, big Oh notation really suppress constant factors and lower order terms.
+- If you have a polynomial then all you have to worry about is what is the highest power in that polynomial and that dominates its growth as "n" goes to infinity. 
+- So recall how one goes about showing that one function is big o of another. The whole key is to find this pair of constants, c and n 
+![image](https://github.com/user-attachments/assets/0eb1c05b-6b48-4908-a294-e69e513484ae)
+
+![image](https://github.com/user-attachments/assets/9b074c83-ca33-4bb0-bbbf-4d0e5c2e0c6b)
+
+Proof by contradiction. 
+for every k>=1, n to the power of k is not O(n to the power of k-1)
+proof by contradiction: Something is not big O of something else? the most frequently useful proof method is gonna be by contradiction. So, remember, proof by contradiction, you assume what you'er trying to establish is actually false, and from that you do a sequential logical steps, culminating in something which is just patently false.
+* suppose n to the power of k is big O of n to the power of (k-1).
+* The opposite of what we're trying to prove. What would that mean? well, we just referred to the definition of Big O notation. If in fact n to the power of k hypothetically were big O of n to the power of (k-1) then by definition there would be two constants, a winning strategy if you like would be c and n not.
+* Such that for all sufficiently large n we have a constant multiple c times n to the power k-1.
+* 
+![image](https://github.com/user-attachments/assets/d86eace8-0b8c-4a15-81d3-21a9d47273ae)
+
+
+
+
 
 
     
