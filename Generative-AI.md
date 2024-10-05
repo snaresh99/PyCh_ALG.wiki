@@ -358,6 +358,66 @@ Key concepts:
 * Lets consider how the flow of data occurs for those tasks that are offloaded between the CPU and GPU.
 * Note that CPU and GPU are two 
 
+![image](https://github.com/user-attachments/assets/3ba27d88-04b2-4bfd-ab13-d2999d0cdf21)
+
+# AI software Ecosystems:
+
+1. VGPU foundation
+2. Frameworks for Deep learning.
+3. Overview of the software stack.
+
+Understand:
+a. Virtual GPU as a foundation technology for AI
+b. Describe the NVIDIA deep learning software stack and the NVIDIA CUDA-X ecosystem.
+c. Define the steps in an AI pipeline workflow.
+d. Identify open source, 3rd party  and NVIDIA framework.
+e. Describe the benefits of the NGC and the enterprise catalog and describe the benefits.
+
+GPU virtualization: VGPU:
+++++++++++++++++++++++++++
+a. VGPU as a foundation technology.
+- The work place is experiencing a pandemic disruption that is changing the form and perspective about how we work.
+- Work place is experiencing a pandemic disruption that is changing the form and perspective about how we work.
+- The adoption of digital technologies has helped organizations respond to the unprecedented challenges.
+- Unprecedented challenges and how digital technologies have helped respond to them.
+- Unprecedented challenges  and increasingly make a mobile workforce more prelavent.
+
+* End user computing will grow to $20 billion dollars and 40% of storage and compute shifting towards service based models.
+- Improve user experience and security IT executive reports.
+- 53% increasing investment.
+- 49% are looking to improve efficiencies.
+
+* Nividia VGPU technology allows IT to deliver graphics rich virtual experience across their use base.
+* Application and desktop virtualization solutions point of failure is user experience.
+* Application and desktop virtualization solutions point of failure is user experience.
+VGPUs virtualize a GPU and share it across multiple VMs. Improving performance and creating new opportunities.
+
+![image](https://github.com/user-attachments/assets/4d814b3e-0ae7-4b08-b96a-12c810f818db)
+
+* Lets review how nvidia virtual gpu software enables multiple virtual machinesto have direct access to single physical GPU while using the same NVIDIA drivers that customers deploy to a single physical GPU while using the same NVIDIA drivers that customers deploy on non-virtualized operating systems.
+* VMware has done a great job over the years. Virtualizing CPU workloads.
+![image](https://github.com/user-attachments/assets/46f161c9-552e-49cc-88a8-879ad66f0393)
+
+
+
+* 
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/23e78c2d-1f19-40d2-a5c2-3b52095c96f1)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
