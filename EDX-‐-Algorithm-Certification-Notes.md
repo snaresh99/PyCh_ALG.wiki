@@ -275,7 +275,37 @@ proof by contradiction: Something is not big O of something else? the most frequ
 * 
 ![image](https://github.com/user-attachments/assets/d86eace8-0b8c-4a15-81d3-21a9d47273ae)
 
+# Big Omega and Theta - Part 1:
+* Formal treatment of aymptotic notation.
+* We already discussed big O notation, which is by far the most important and ubiquitous concept that's part of asymptotic notation, but, for completeness, I do want to tell you about couple of close relatives of big O, namely Omega and Theta.
 
+* If big O is analogous to less than or equal to, then omega and theta are analogous to greater than or equal to, and equal to respectively.
+* The formal definition of omega notation closely mirrors to that of big O notation. We say that one function, T of N is big omega of another function, F of N, if eventually, that is for sufficiently large N, it's lower bounded by a constant multiple of F of N. And we quantify the ideas of a constant multiple and eventually in exactly the same was as before namely via explicitly giving two constants, C and N not, such that T of N is bounded below by C times F of N for all sufficiently large N. That is for all N atleast N not.
+![image](https://github.com/user-attachments/assets/a58b5f64-3a8a-4bd1-a99f-fb333973a392)
+
+# Theta Notation
+* Theta notation is the equivalent of equals, and so it just means that the function is both Big O of F of Nand Omega of F of N. An equivalent way to think about this is that, eventually, T of N is sandwiched between two different constant multiples of F of N. 
+* The two notations are equivalent, that is, one implies the other and vice versa. So what do i mean by T of N is eventually sandwiched between two multiples of F of N?
+* 
+![image](https://github.com/user-attachments/assets/6136a5fa-ac78-441e-9575-0e2da1225b6e)
+
+![image](https://github.com/user-attachments/assets/7fe0c442-151c-4723-885c-55df681504f3)
+
+![image](https://github.com/user-attachments/assets/94c5e913-f8ac-464d-9796-09d97f709b20)
+
+# Little Oh notation
+* In contrast to big oh notation, big Oh notation is a less than or equal to type relation, little O is strictly less than relation. 
+* So intuitively, it means that one function is growing strictly less quickly than another. So formally we say that a function T of N is little O of F of N, if and only if for all constants C, there is a constant N no beyond which T of N is upper bounded by this constant multiple C times by F of N.
+
+Examples:
+++++++++
+![image](https://github.com/user-attachments/assets/fb308264-8a4d-4b95-94b8-c1c247a91139)
+
+![image](https://github.com/user-attachments/assets/5b9664db-43a6-49b3-a8c5-90f7dce61fd2)
+
+![image](https://github.com/user-attachments/assets/ac6e9c4d-39ab-45f1-89b2-3a6d3c36c0f6)
+
+![image](https://github.com/user-attachments/assets/2348080c-c7a3-43d3-901a-d2f220193a26)
 
 
 
