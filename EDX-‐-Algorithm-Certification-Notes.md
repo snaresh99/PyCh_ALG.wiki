@@ -307,8 +307,28 @@ Examples:
 
 ![image](https://github.com/user-attachments/assets/2348080c-c7a3-43d3-901a-d2f220193a26)
 
+# Asymptotic Analysis
+* In mathematical analysis, asymptotic analysis, also known as asymptotics, is a method of describing limiting behavior.
+- As an illustration, suppose that we are interested in the properties of a function f(n) as n becomes very large. If f(n) = nsqured  + 3n, then as n becomes very large, the term 3n becomes insignificant compared to n squred. The function f(n) is said to be asymptotic equivalent to n squre, as n -> infinity.
 
+- f( n) is asymptotic to n square.
 
+# O(n log n) Algorithm for counting inversions 1 - part 1
+
+* Apply divide and conquer algorithm.
+- Extend the merge sort algorithm to solve a problem involving counting the number of inversions of an array.
+- The divide and conquer paradigm.
+1. Divide into smaller sub problems.
+2. conquer via recursive calls.
+3. Combine the solutions to the subproblem into one problem.
+
+Generally the largest amount of ingenuity happens in the third step. 
+How do you actually quickly combine solutions to subproblems into one of the original problem.
+
+Problem1: Counting inversions1: 
+![image](https://github.com/user-attachments/assets/f2ce7186-30bd-40b0-b9e1-db30c5f035b4)
+![image](https://github.com/user-attachments/assets/87279da2-d050-4fd9-8dbd-15bf465dc0af)
+![image](https://github.com/user-attachments/assets/c9c066da-1653-49f2-9a2f-29cb39a4f432)
 
     
 
