@@ -259,8 +259,26 @@ a. shape property: A binary heap is a complete binary tree; that is, all levels 
 b. Heap property: the key stored in each node is either greater than or equal to >= or less than or equal to (<=) the keys in the node's children, according to some total order.
 ![image](https://github.com/user-attachments/assets/6da1484f-5019-43b1-84d6-0bb7fa65e6c6)
 
+* Heaps where the parent key is greater than or equal to the child keys are called max heaps. Those where it is less than or equal to are called min heaps. 
+* Efficient (that is, logarithmic time) algorithms are known for the two operations needed to implement a priority queue  on a binary heap:
+a. inserting an element.
+b. Removing the smallest or largest element from (respectively) a min heap or max heap.
 
+Binary heaps are also commonly employed in the heapsort sorting algorithm, which is an in place algorithm because binary heaps can be implemented as a implicit data structure, sorting keys in an array and using their relative positions within that array to represent child parent relationships.
 
+https://en.wikipedia.org/wiki/Binary_heap
+
+Heap operations:
+- Both insert and remove operations modify the heap to preserve the shape property first, by adding or removing from the end of the heap. Then the heap property is restored by traversing up or down the heap.
+- Both operations take O(logn) time.
+
+Insert:
+* To insert an element to a heap, we perform the following steps:
+1. Add the element to the bottom level of the heap at the left most open space.
+2. Compare the added element with its parent; if they are in the correct order , stop.
+3. if not, swap the element with its parent and return to the previous step.
+
+step 2 and 3, which restore the heap property by comparing and possibly swapping a node with its parent, are called the up heap operation( also known as bubble-up, percolate up, shift -up, trickel up, ).
 
 
 
