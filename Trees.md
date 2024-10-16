@@ -247,6 +247,21 @@ https://en.wikipedia.org/wiki/Heap_(data_structure)
 
 # Heap
 * In computer science, a heap is a tree-based data structure that satisfies the heap property:
+* In a max heap, for any given node C, if P is a parent node of C, then the key( the value) of P is greater than or equal to the key of C. In a min heap, the key of P is less than or equal to the key of C. The node at the top of the heap (with no parents) is called the root node.
+
+* The heap is one maximally efficient implementation of an abstract data type called a priority queue, and in fact, priority queues are often referred to as heaps, regardless of how they may be implemented. 
+* In a heap, the highest (or lowest) priority element is always stored at the root. However, a heap is not a sorted structure; it can be regarded as being partially ordered.
+* A heap is a useful data structure when it is necessary to remove the object with the highest (or lowest) priority, or when insertions need to be interspersed with removals of the root node.
+
+* Binary heap: A binary heap is a heap data structure that takes the form of a binary tree. Binary heaps are common way of implementing priority queues. 
+- A binary heap is defined as a binary tree with two additional constraints:
+a. shape property: A binary heap is a complete binary tree; that is, all levels of the tree, except possibly the last one (deepest) are fully filled, and, if the last level of the tree is not complete, the nodes of that level are filled from left to right.
+b. Heap property: the key stored in each node is either greater than or equal to >= or less than or equal to (<=) the keys in the node's children, according to some total order.
+![image](https://github.com/user-attachments/assets/6da1484f-5019-43b1-84d6-0bb7fa65e6c6)
+
+
+
+
 
 
 
