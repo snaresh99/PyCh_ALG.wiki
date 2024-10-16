@@ -330,6 +330,19 @@ Problem1: Counting inversions1:
 ![image](https://github.com/user-attachments/assets/87279da2-d050-4fd9-8dbd-15bf465dc0af)
 ![image](https://github.com/user-attachments/assets/c9c066da-1653-49f2-9a2f-29cb39a4f432)
 
+The divide and conquer algorithm:
+1. divide into smaller sub problems
+2. conquer the subproblems using recursive calls.
+- Of course, it's not quite as easy as just doing these two steps. Dividing the problem, and then solving the sub problems recursively. Usually, you have some extra cleanup work after the recursive calls, and to stitch together the solutions to the sub problems into one for the big problem, the problem that you actually care about. Recall, for example, in merge sort, after our recursive calls, the left half of the array was sorted, the right half of the array was sorted, but  we will still had to stitch those together. Merge into a sorted version of the entire array. So the step is to combine. The solutions to the subproblem into one problem. Generally, the largest amount of ingenuity happens in the third step.
+
+3. Combine solutions of subproblems into one solution for the original problem.
+![image](https://github.com/user-attachments/assets/9d368e3c-cb17-43fc-83d1-ae8dba481e70)
+- There are one, two, and three crossing line segments.
+- And these are exactly in correspondence with the three inversions.
+- we found earlier: (3,2), (5,2), and (5,4)
+Motivation: Numerical similarity measure between two ranked lists.
+
+
     
 
 
