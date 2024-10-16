@@ -243,6 +243,10 @@ Swap2:
 * of course, if the newly added item is very small, we may still need to swap it up another level.
 * in fact, we may need to keep swapping until we get to the top of the tree.
 
+https://en.wikipedia.org/wiki/Heap_(data_structure)
+
+# Heap
+* In computer science, a heap is a tree-based data structure that satisfies the heap property:
 
 
 
