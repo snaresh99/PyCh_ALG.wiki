@@ -341,7 +341,10 @@ The divide and conquer algorithm:
 - And these are exactly in correspondence with the three inversions.
 - we found earlier: (3,2), (5,2), and (5,4)
 Motivation: Numerical similarity measure between two ranked lists.
+For collaborating filtering)
+"Collaborating Filtering").
 
+- Lets now turn our attention to the problem of computing the number of inversions of any array as quickly as possible. So one option that is certainly available to us is the brute force algorithm. Andy by brute force i just mean, we could setup a double for loop. One which goes through I , one which goes through j bigger than i and we just check each pair i j individually with i less than j whether that particular array entities AI an AI is inverted and if it is then wee add it to our running count. An then wee return the final count at the end of the double for loop.
 
     
 
