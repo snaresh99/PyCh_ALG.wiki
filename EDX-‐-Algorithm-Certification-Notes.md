@@ -414,6 +414,10 @@ Count(array A, length n)
         Z = CountSplitInv(A,n)
     return X+Y+Z
 
+Proof of induction meaning: A proof of induction is a mathematical technique that shows a statement is true for all values of a natural number.
+Base case: Prove that the statement is true for the initial value of n, usually 0 or 1.
+Induction hypothesis: Assume that the statement is true for some value k.
+induction step: prove that the statement is true for n = k+1 by using the fact that is true for n =k
 
 
 
