@@ -346,6 +346,81 @@ For collaborating filtering)
 
 - Lets now turn our attention to the problem of computing the number of inversions of any array as quickly as possible. So one option that is certainly available to us is the brute force algorithm. Andy by brute force i just mean, we could setup a double for loop. One which goes through I , one which goes through j bigger than i and we just check each pair i j individually with i less than j whether that particular array entities AI an AI is inverted and if it is then wee add it to our running count. An then wee return the final count at the end of the double for loop.
 
+* Number of inversions of an array as quickly as possible. So one option that is certainly available to us is the brute force algorithm. And by brute force i just mean we could set up a double for loop. One which goes through i , one which goes through j bigger than I, and we just check each pair IJ individually with I less than J whether that particular pair of array entities AI and AI is inverted and if it is then we add it to our running count. And then we return the final count at the end of the double for loop. 
+* We just observed, there's N squared or a quadratic number of potential inversions so this algorithms almost going to run in time quadratic in the array link. 
+* Remember the mantra of any good algorithm designer. Can we do better?
+* the answer is yes and the method we will be using, divide and conquer.
+* The way in which we'll divide will be motivated directly by merge sort, where we recursively separately on the left and the right half of the array. We're gonna do the same thing here.
+* To understand how much progress we can make purely using recursion let's classify the inversions of array into one of three types. So suppose we have an inversion of an array I, J and remember in an inversion you always have I less than J.
+Key idea#1: Divide and Conquer:
+++++++++++++++++++++++++++++++++
+Call an inversion (i, j) with i < j
+left if i,j <= n/2
+right if i,j >= n/2
+split if i <= n/2 < j
+![image](https://github.com/user-attachments/assets/4f3bcb82-80cd-4cd6-955a-cb02f8887cca)
+
+![image](https://github.com/user-attachments/assets/769f9812-b24d-4e79-9698-74c536d4b9e5)
+
+High Level Description of the algorithm:
+count(array A, length n)
+    if n =1 return 0
+    else:
+       x =count(1st half of A, n/2)
+       y =count(n/2, 2nd half of A)
+       z = count split inv(A,n)=> Currently unimplemented.
+    return x+y+z
+Goal: implement count split inversion in linear (O(n))
+![image](https://github.com/user-attachments/assets/69302b3d-ecde-4518-939c-80ac1ea6161e)
+
+Second part of the array contains the numbers one up to N over two, that has quadratic number of inversions.
+
+- all of which are split. So, what we're attempting to do here is count up a quadratic number of things using only linear time. Can it really be done?
+- So far, we've developed a divide and conquer approach to counting the number of inversions of an array, so we're gonna split the array in two parts, recursively count inversions on the left and on the right.
+- We've identified the key challenge as counting the number of split inversions quickly.
+- where a split inversion means that earlier indexes in the left half of the array, the second indexes in the right half of the array. These are precisely inversions that are going to be missed by both of our recursive calls. 
+https://itzsyboo.medium.com/algorithms-studynote-2-divide-and-conquer-counting-inversions-9e0899bc9e26
+
+The Divide and Conquer:
+1. Divide into smaller subproblems
+2. Conquer via recursive calls.
+3. Merge solutions of subproblems into one for the original prolem.
+
+Take previous merging sort as an example, we split the list into two sub list recursively, sort each of them in turn, and interleave both results appropriately to obtain the sorted versions of the given list.
+![image](https://github.com/user-attachments/assets/5e62cd85-f06e-4b19-816e-6a1375400e71)
+
+Counting Inversions:
+- Here is another problem using divide and conquer. First of all, inversions aree pairs of numbers, ina disordered list, where the larger of the two is to the left of the smaller.
+- What we have to do is to return the number of inversions in the input list.
+Input: array A containing the numbers 1,2,3,.. n in some arbitrary order.
+output: number of inversions = number of pairs (i, j) of array indices with i<j and A[i] > A[j]
+
+Brute-force
+using two “for” loop, making it θ(n²) time complexity
+
+Divide and Conquer
+We can certainly do better than the brute-force approach by divide and conquer. Here, we divide the inversion (i, j) into 3 different groups:
+
+Left inversion: if i, j<n/2
+Right inversion: if i, j>n/2
+Split inversion: if i ≤ n/2 <j
+The first two can be compute recursively. However, the split inversion needs separate subroutine. After combine the number of inversions of the three groups, we can get the total number. The steps can be represented as follow:
+
+Count(array A, length n)
+    if n = 1, return 0
+    else
+        X = Count(1st half of A, n/2)
+        Y = Count(2nd half of A, n/2)
+        Z = CountSplitInv(A,n)
+    return X+Y+Z
+
+
+
+
+
+
+
+
     
 
 
